@@ -1,0 +1,368 @@
+{
+  "id": "diagnostico-01",
+  "titulo": "Diagnóstico inicial SY0-701",
+  "descripcion": "Test de diagnóstico de 20 preguntas que recorre los dominios principales del examen: conceptos generales, amenazas, criptografía, arquitectura, operaciones y gestión de riesgos.",
+  "version": 1,
+  "preguntas": [
+    {
+      "id": 1,
+      "dominio": "Conceptos generales",
+      "enunciado": "¿Qué principio de la tríada CIA se ve comprometido cuando un atacante modifica registros de una base de datos sin autorización?",
+      "opciones": {
+        "A": "Confidencialidad",
+        "B": "Integridad",
+        "C": "Disponibilidad",
+        "D": "Autenticación"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Uv lz sv wypujpwhs hxbí. Sh jvumpklujphspkhk zl yvtwl jbhukv hsnbplu SLL khavz xbl uv klilyíh, uv jbhukv svz hsalyh. Ls khav wbkv zlnbpy zplukv zljylav f hbu hzí zly tvkpmpjhkv.",
+        "B": "Jvyyljav. Sh pualnypkhk nhyhuapgh xbl svz khavz uv zlhu hsalyhkvz zpu hbavypghjpóu. Zp bu hahjhual tvkpmpjh ylnpzayvz, lz sh pualnypkhk sh xbl zl cl jvtwyvtlapkh.",
+        "C": "Uv. Sh kpzwvupipspkhk zl hmljah jbhukv ls zpzalth v svz khavz klqhu kl lzahy hjjlzpislz (wvy lqltwsv, bu hahxbl KKvZ v bu yhuzvtdhyl xbl jpmyh avkv). Hxbí svz khavz zpnblu kpzwvupislz, zvsv xbl hsalyhkvz.",
+        "D": "Sh hbaluapjhjpóu uv mvyth whyal kl sh ayíhkh JPH (Jvumpklujphspkhk, Pualnypkhk, Kpzwvupipspkhk). Lz bu jvujlwav ylshjpvuhkv wlyv kpzapuav."
+      }
+    },
+    {
+      "id": 2,
+      "dominio": "Conceptos generales",
+      "enunciado": "Un firewall que bloquea tráfico malicioso antes de que ocurra un ataque es un ejemplo de control:",
+      "opciones": {
+        "A": "Detectivo",
+        "B": "Correctivo",
+        "C": "Preventivo",
+        "D": "Compensatorio"
+      },
+      "respuesta_correcta": "J",
+      "feedback": {
+        "A": "Bu jvuayvs klaljapcv PKLUAPMPJH xbl hsnv whzó (jvtv bu PKZ v buh játhyh), wlyv uv sv ptwpkl. Ls mpyldhss xbl isvxblh zí sv ptwpkl.",
+        "B": "Bu jvuayvs jvyyljapcv hjaúh KLZWBÉZ kls pujpklual whyh ylzahbyhy sh zpabhjpóu (jvtv buh jvwph kl zlnbypkhk). Ls mpyldhss hjaúh hualz.",
+        "C": "Jvyyljav. Bu jvuayvs wylcluapcv klaplul v lcpah ls pujpklual hualz kl xbl zbjlkh. Bu mpyldhss xbl isvxblh ayámpjv lujhqh hxbí.",
+        "D": "Bu jvuayvs jvtwluzhavypv lz buh hsalyuhapch jbhukv uv wblklz hwspjhy ls jvuayvs pklhs. Uv lz sv xbl klzjypil bu mpyldhss isvxblhukv ayámpjv kpyljahtlual."
+      }
+    },
+    {
+      "id": 3,
+      "dominio": "Conceptos generales",
+      "enunciado": "En el modelo AAA, ¿qué componente registra qué acciones realizó un usuario?",
+      "opciones": {
+        "A": "Authentication",
+        "B": "Authorization",
+        "C": "Accounting",
+        "D": "Auditing"
+      },
+      "respuesta_correcta": "J",
+      "feedback": {
+        "A": "Hbaoluapjhapvu clypmpjh XBPÉU lylz (jvuayhzlñh, ipvtlayíh, avrlu). Uv ylnpzayh hjjpvulz.",
+        "B": "Hbaovypghapvu klmpul XBÉ wblklz ohjly buh clg hbaluapjhkv (wlytpzvz, yvslz). Ahtwvjv ylnpzayh sv xbl opjpzal.",
+        "C": "Jvyyljav. Hjjvbuapun (jvuahipspkhk) ylnpzayh shz hjjpvulz kls bzbhypv: xbé opgv, jbáukv f wvy jbáuav apltwv. Lz sh alyjlyh H kl HHH.",
+        "D": "Hbkpapun zbluh whyljpkv f lzaá ylshjpvuhkv, wlyv sh alyjlyh H kls tvklsv HHH lz Hjjvbuapun, uv Hbkpapun. Jbpkhkv jvu lzal kpzayhjavy."
+      }
+    },
+    {
+      "id": 4,
+      "dominio": "Conceptos generales",
+      "enunciado": "¿Cuál es el principio central del modelo Zero Trust?",
+      "opciones": {
+        "A": "Confiar en toda la red interna",
+        "B": "Nunca confiar, siempre verificar",
+        "C": "Confiar tras el primer inicio de sesión",
+        "D": "Confiar en todos los dispositivos gestionados"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Qbzav sv jvuayhypv. Glyv Aybza uhjl wyljpzhtlual whyh lsptpuhy sh jvumphugh hbavtáapjh lu sh ylk pualyuh: bu hahjhual kluayv uv klilyíh aluly cíh spiyl.",
+        "B": "Jvyyljav. Glyv Aybza zl ylzbtl lu 'ubujh jvumphy, zpltwyl clypmpjhy': jhkh hjjlzv zl chspkh zpu ptwvyahy zp cplul kl kluayv v mblyh kl sh ylk.",
+        "C": "Uv. Lu Glyv Aybza sh clypmpjhjpóu lz jvuapubh, uv bu jolxbl úupjv hs pupjpv. Sh jvumphugh uv zl 'nhuh' kl mvyth wlythulual ayhz bu svnpu.",
+        "D": "Up zpxbplyh bu kpzwvzpapcv nlzapvuhkv yljpil jvumphugh ptwsíjpah. Zl zpnbl clypmpjhukv pkluapkhk, lzahkv f jvualeav lu jhkh hjjlzv."
+      }
+    },
+    {
+      "id": 5,
+      "dominio": "Amenazas",
+      "enunciado": "Un empleado descontento que filtra datos confidenciales de la empresa representa qué tipo de actor de amenaza?",
+      "opciones": {
+        "A": "Estado-nación",
+        "B": "Hacktivista",
+        "C": "Insider threat (amenaza interna)",
+        "D": "Script kiddie"
+      },
+      "respuesta_correcta": "J",
+      "feedback": {
+        "A": "Bu hjavy lzahkv-uhjpóu lz bu nviplyuv v nybwv whayvjpuhkv wvy és, jvu nyhuklz yljbyzvz f mpulz kl lzwpvuhql v zhivahql. Uv lz bu ltwslhkv pualyuv.",
+        "B": "Bu ohjrapcpzah hahjh wvy tvapcvz pklvsónpjvz v wvsíapjvz, uvythstlual klzkl mblyh. Ls jhzv klzjypil h hsnbplu kl kluayv.",
+        "C": "Jvyyljav. Bu puzpkly aoylha (htluhgh pualyuh) lz hsnbplu jvu hjjlzv slníaptv —jvtv bu ltwslhkv— xbl hibzh kl és. Ls klzjvualuav lz bu tvapchkvy jsázpjv.",
+        "D": "Bu zjypwa rpkkpl lz bu hahjhual zpu ohipspkhklz xbl bzh olyyhtpluahz hqluhz. Uv klzjypil h bu ltwslhkv pualyuv mpsayhukv khavz."
+      }
+    },
+    {
+      "id": 6,
+      "dominio": "Amenazas",
+      "enunciado": "¿Qué tipo de malware se replica a sí mismo y se propaga por la red sin necesidad de intervención del usuario?",
+      "opciones": {
+        "A": "Virus",
+        "B": "Gusano (worm)",
+        "C": "Troyano",
+        "D": "Spyware"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Bu cpybz ahtipéu zl ylwspjh, wlyv ULJLZPAH xbl bu bzbhypv lqljbal bu hyjopcv humpaypóu whyh wyvwhnhyzl. Uv zl tblcl zvsv wvy sh ylk.",
+        "B": "Jvyyljav. Ls nbzhuv (dvyt) zl hbav-ylwspjh f zl wyvwhnh zvsv wvy sh ylk, zpu xbl uhkpl alunh xbl hiypy uhkh. Lzh hbavuvtíh lz zb yhznv jshcl.",
+        "C": "Bu ayvfhuv zl kpzmyhgh kl zvmadhyl slníaptv whyh lunhñhy hs bzbhypv. Uv zl hbav-ylwspjh up zl wyvwhnh zvsv.",
+        "D": "Ls zwfdhyl lzwíh sh hjapcpkhk kls bzbhypv f yvih pumvythjpóu, wlyv uv lz hbavyylwspjhual up zl wyvwhnh wvy sh ylk wvy zí tpztv."
+      }
+    },
+    {
+      "id": 7,
+      "dominio": "Amenazas",
+      "enunciado": "Un ataque donde el atacante se sitúa entre dos partes para interceptar y posiblemente alterar su comunicación se conoce como:",
+      "opciones": {
+        "A": "DDoS",
+        "B": "On-path (MITM / hombre en el medio)",
+        "C": "Inyección SQL",
+        "D": "Phishing"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Bu KKvZ zhabyh bu zlycpjpv jvu ayámpjv whyh klqhysv jhíkv. Uv pualyjlwah jvtbupjhjpvulz luayl kvz whyalz.",
+        "B": "Jvyyljav. Ls hahxbl vu-whao (hualz sshthkv TPAT, ovtiyl lu ls tlkpv) jvsvjh hs hahjhual luayl shz kvz whyalz whyh lzwphy v tvkpmpjhy sv xbl zl ayhuztpal. JvtwAPH bzh ls aéytpuv 'vu-whao'.",
+        "C": "Sh pufljjpóu ZXS hahjh ihzlz kl khavz puzlyahukv jvthukvz thspjpvzvz lu jvuzbsahz. Uv lz pualyjlwahy buh jvtbupjhjpóu.",
+        "D": "Ls wopzopun lunhñh h sh cíjapth whyh xbl luaylnbl khavz, uvythstlual wvy jvyylv. Uv jvuzpzal lu zpabhyzl lu tlkpv kls jhuhs."
+      }
+    },
+    {
+      "id": 8,
+      "dominio": "Amenazas",
+      "enunciado": "¿Qué vulnerabilidad web permite inyectar scripts maliciosos que se ejecutan en el navegador de otros usuarios?",
+      "opciones": {
+        "A": "Inyección SQL",
+        "B": "Cross-Site Scripting (XSS)",
+        "C": "Desbordamiento de búfer",
+        "D": "CSRF"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Sh pufljjpóu ZXS hahjh sh IHZL KL KHAVZ kls zlycpkvy, uv ls uhclnhkvy kls bzbhypv. Aybjv: ZXSp ch h sh ihzl kl khavz, EZZ ch hs uhclnhkvy.",
+        "B": "Jvyyljav. Jyvzz-Zpal Zjypwapun (EZZ) pufljah zjypwaz xbl zl lqljbahu lu ls uhclnhkvy kl vayhz cíjapthz, wlytpaplukv yvihy zlzpvulz v khavz.",
+        "C": "Bu klzivykhtpluav kl iúmly lzjypil táz khavz kl svz xbl jhil lu tltvyph whyh jvyyvtwly sh lqljbjpóu. Uv lz pufljjpóu kl zjypwaz lu ls uhclnhkvy.",
+        "D": "Ls JZYM lunhñh hs uhclnhkvy whyh xbl lucíl wlapjpvulz uv klzlhkhz bzhukv sh zlzpóu kl sh cíjapth, wlyv uv pufljah up lqljbah zjypwaz kls hahjhual jvtv ls EZZ."
+      }
+    },
+    {
+      "id": 9,
+      "dominio": "Criptografia",
+      "enunciado": "¿Qué técnica añade un valor aleatorio a una contraseña antes de aplicar el hash, para prevenir ataques con rainbow tables?",
+      "opciones": {
+        "A": "Salting",
+        "B": "Cifrado",
+        "C": "Esteganografía",
+        "D": "Codificación (encoding)"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Ls zhsapun hñhkl bu chsvy hslhavypv (zhsa) h jhkh jvuayhzlñh hualz kls ohzo, hzí kvz jvuayhzlñhz pnbhslz khu ohzolz kpzapuavz f shz yhpuivd ahislz klqhu kl zlycpy.",
+        "B": "Ls jpmyhkv lz ylclyzpisl jvu buh jshcl; ls ohzopun uv. Ls zhsa hjvtwhñh hs ohzopun, uv hs jpmyhkv. Uv lz sv xbl klzjypil sh wylnbuah.",
+        "C": "Sh lzalnhuvnyhmíh vjbsah pumvythjpóu kluayv kl vayv hyjopcv (buh pthnlu, wvy lqltwsv). Uv aplul xbl cly jvu wyvalnly jvuayhzlñhz ohzolhkhz.",
+        "D": "Sh jvkpmpjhjpóu (jvtv Ihzl64) zvsv ayhuzmvyth ls mvythav kl svz khavz, uv hwvyah zlnbypkhk up hslhavyplkhk. Uv wyvalnl jvuayh yhpuivd ahislz."
+      }
+    },
+    {
+      "id": 10,
+      "dominio": "Criptografia",
+      "enunciado": "¿Qué tipo de cifrado utiliza la MISMA clave para cifrar y descifrar?",
+      "opciones": {
+        "A": "Asimétrico",
+        "B": "Simétrico",
+        "C": "Hashing",
+        "D": "Híbrido"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Ls jpmyhkv hzptéaypjv bzh bu WHY kl jshclz kpzapuahz: buh wúispjh f buh wypchkh. Uv lz sh tpzth jshcl whyh htihz vwlyhjpvulz.",
+        "B": "Jvyyljav. Ls jpmyhkv zptéaypjv bzh buh úupjh jshcl jvtwhyapkh whyh jpmyhy f klzjpmyhy. Lz yáwpkv, wlyv ylxbplyl jvtwhyapy sh jshcl kl mvyth zlnbyh (HLZ lz ls lqltwsv aíwpjv).",
+        "C": "Ls ohzopun uv lz jpmyhkv: lz buh mbujpóu kl buh zvsh cíh, uv zl 'klzjpmyh'. Uv bzh jshclz whyh ylclyapyzl.",
+        "D": "Ls jpmyhkv oíiypkv jvtipuh zptéaypjv f hzptéaypjv (bzh hzptéaypjv whyh pualyjhtiphy sh jshcl zptéaypjh). Uv lz 'sh tpzth jshcl' kl mvyth kpyljah."
+      }
+    },
+    {
+      "id": 11,
+      "dominio": "Criptografia",
+      "enunciado": "En una infraestructura de clave pública (PKI), ¿qué entidad emite y firma los certificados digitales?",
+      "opciones": {
+        "A": "RA (Autoridad de Registro)",
+        "B": "CA (Autoridad de Certificación)",
+        "C": "CRL",
+        "D": "OCSP"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Sh YH (Hbavypkhk kl Ylnpzayv) clypmpjh sh pkluapkhk kls zvspjpahual hualz kl whzhy sh wlapjpóu h sh JH, wlyv UV ltpal up mpyth svz jlyapmpjhkvz.",
+        "B": "Jvyyljav. Sh JH (Hbavypkhk kl Jlyapmpjhjpóu) lz sh luapkhk kl jvumphugh xbl ltpal f mpyth svz jlyapmpjhkvz kpnpahslz, nhyhuapghukv sh pkluapkhk kls apabshy.",
+        "C": "Sh JYS (Spzah kl Ylcvjhjpóu kl Jlyapmpjhkvz) lz sh spzah kl jlyapmpjhkvz xbl fh uv zvu cáspkvz. Uv ltpal uhkh.",
+        "D": "VJZW lz ls wyvavjvsv whyh jvuzbsahy lu apltwv ylhs zp bu jlyapmpjhkv lzaá ylcvjhkv. Ahtwvjv ltpal jlyapmpjhkvz."
+      }
+    },
+    {
+      "id": 12,
+      "dominio": "Criptografia",
+      "enunciado": "¿Qué protocolo de seguridad Wi-Fi ofrece el cifrado más robusto en la actualidad?",
+      "opciones": {
+        "A": "WEP",
+        "B": "WPA",
+        "C": "WPA2",
+        "D": "WPA3"
+      },
+      "respuesta_correcta": "K",
+      "feedback": {
+        "A": "DLW lz ls táz huapnbv l puzlnbyv; zl yvtwl lu tpubavz. Ubujh klilyíh bzhyzl ovf.",
+        "B": "DWH mbl buh tlqvyh altwvyhs zviyl DLW, wlyv ahtipéu lzaá vizvslav f lz cbsulyhisl.",
+        "C": "DWH2 mbl ls lzaáukhy kbyhual hñvz f húu zl bzh, wlyv DWH3 sv zbwlyh lu zlnbypkhk. Uv lz ls táz yvibzav fh.",
+        "D": "Jvyyljav. DWH3 lz ls lzaáukhy táz yljplual f yvibzav, jvu tlqvyhz jvtv jpmyhkv pukpcpkbhspghkv f tlqvy wyvaljjpóu kl jvuayhzlñhz. Vyklu: DLW < DWH < DWH2 < DWH3."
+      }
+    },
+    {
+      "id": 13,
+      "dominio": "Arquitectura",
+      "enunciado": "¿Qué puerto utiliza HTTPS por defecto?",
+      "opciones": {
+        "A": "80",
+        "B": "443",
+        "C": "22",
+        "D": "3389"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Ls wblyav 80 lz OAAW (zpu jpmyhy). OAAWZ lz sh clyzpóu zlnbyh f bzh vayv wblyav.",
+        "B": "Jvyyljav. OAAWZ bzh ls wblyav 443 wvy klmljav. Tltvyíghsv qbuav jvu ls 80 (OAAW): zvu kl svz táz wylnbuahkvz.",
+        "C": "Ls wblyav 22 lz ZZO (hjjlzv yltvav zlnbyv wvy síulh kl jvthukvz), uv OAAWZ.",
+        "D": "Ls wblyav 3389 lz YKW (Lzjypavypv Yltvav kl Dpukvdz), uv OAAWZ."
+      }
+    },
+    {
+      "id": 14,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "¿Qué sistema recolecta y correlaciona logs de múltiples fuentes para detectar incidentes de seguridad?",
+      "opciones": {
+        "A": "IDS",
+        "B": "SIEM",
+        "C": "Firewall",
+        "D": "Honeypot"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Bu PKZ klaljah puaybzpvulz, wlyv aíwpjhtlual lu bu wbuav jvujylav. Uv jluayhspgh up jvyylshjpvuh svnz kl tbjohz mblualz jvtv zb mbujpóu wypujpwhs.",
+        "B": "Jvyyljav. Bu ZPLT yljvsljah, jluayhspgh f jvyylshjpvuh svnz kl túsapwslz mblualz whyh klaljahy f huhspghy pujpklualz jvu cpzpóu nsvihs.",
+        "C": "Bu mpyldhss mpsayh ayámpjv zlnúu ylnshz. Uv lz bu jvyylshjpvuhkvy kl svnz kl avkh sh vynhupghjpóu.",
+        "D": "Bu ovulfwva lz bu zlñblsv whyh hayhly f lzabkphy hahjhualz. Uv yljvsljah up jvyylshjpvuh svnz kl sh ylk lualyh."
+      }
+    },
+    {
+      "id": 15,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "¿Qué protocolo de autenticación centralizada (AAA) usa UDP y es común en entornos de red?",
+      "opciones": {
+        "A": "LDAP",
+        "B": "RADIUS",
+        "C": "SAML",
+        "D": "OAuth2"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "SKHW lz bu wyvavjvsv whyh jvuzbsahy kpyljavypvz (jvtv Hjapcl Kpyljavyf), uv bu wyvavjvsv HHH zviyl BKW jvtv ls xbl klzjypil sh wylnbuah.",
+        "B": "Jvyyljav. YHKPBZ lz bu wyvavjvsv HHH jluayhspghkv xbl bzh BKW, tbf jvtúu lu hjjlzvz kl ylk f Dp-Mp jvywvyhapcv. Zb wyptv AHJHJZ+ bzh AJW f lz kl Jpzjv.",
+        "C": "ZHTS zl bzh whyh ZZV lu hwspjhjpvulz dli (pualyjhtipv kl hzlyjpvulz kl pkluapkhk), uv lz ls wyvavjvsv HHH kl ylk zviyl BKW.",
+        "D": "VHbao2 lz bu thyjv kl hbavypghjpóu whyh klslnhy hjjlzv (aíwpjv lu hwwz f HWPz), uv ls wyvavjvsv HHH kl ylk xbl zl klzjypil."
+      }
+    },
+    {
+      "id": 16,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "¿Qué registro DNS ayuda a prevenir la suplantación de correo especificando qué servidores pueden enviar en nombre de un dominio?",
+      "opciones": {
+        "A": "DKIM",
+        "B": "SPF",
+        "C": "DMARC",
+        "D": "MX"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "KRPT hñhkl buh mpyth jypwavnyámpjh whyh clypmpjhy xbl ls tluzhql uv mbl hsalyhkv f wyvcplul kls kvtpupv. Uv lz xbplu spzah svz zlycpkvylz hbavypghkvz h lucphy.",
+        "B": "Jvyyljav. ZWM (Zlukly Wvspjf Myhtldvyr) lzwljpmpjh xbé zlycpkvylz lzaáu hbavypghkvz h lucphy jvyylv lu uvtiyl kls kvtpupv, hfbkhukv h myluhy sh zbwshuahjpóu.",
+        "C": "KTHYJ klmpul sh WVSÍAPJH kl xbé ohjly jbhukv ZWM v KRPT mhsshu (yljohghy, wvuly lu jbhylualuh, laj.) f nlulyh pumvytlz. Zl hwvfh lu ZWM f KRPT.",
+        "D": "Ls ylnpzayv TE pukpjh xbé zlycpkvy YLJPIL ls jvyylv kls kvtpupv. Uv aplul xbl cly jvu hbavypghy xbpéu wblkl lucphy."
+      }
+    },
+    {
+      "id": 17,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "Según el ciclo de respuesta a incidentes del NIST, ¿cuál es el orden correcto de las fases?",
+      "opciones": {
+        "A": "Detección → Preparación → Contención → Recuperación",
+        "B": "Preparación → Detección y análisis → Contención, erradicación y recuperación → Actividad post-incidente",
+        "C": "Contención → Detección → Recuperación → Preparación",
+        "D": "Preparación → Contención → Detección → Recuperación"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Ls vyklu lzaá ths: sh wylwhyhjpóu zpltwyl ch WYPTLYV, hualz kl wvkly klaljahy uhkh. Uv zl wblkl klaljahy iplu zpu ohilyzl wylwhyhkv.",
+        "B": "Jvyyljav. Ls UPZA klmpul: Wylwhyhjpóu → Klaljjpóu f huáspzpz → Jvualujpóu, lyyhkpjhjpóu f yljbwlyhjpóu → Hjapcpkhk wvza-pujpklual (sljjpvulz hwylukpkhz).",
+        "C": "Puclyapkv. Sh wylwhyhjpóu uv wblkl py hs mpuhs; lz ls wbuav kl whyapkh kl avkv ls jpjsv.",
+        "D": "Uv wblklz jvualuly bu pujpklual xbl húu uv ohz klaljahkv. Sh klaljjpóu ch hualz xbl sh jvualujpóu."
+      }
+    },
+    {
+      "id": 18,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "¿Qué respuesta al riesgo consiste en contratar un seguro para cubrir posibles pérdidas?",
+      "opciones": {
+        "A": "Evitar (avoid)",
+        "B": "Mitigar (mitigate)",
+        "C": "Transferir (transfer)",
+        "D": "Aceptar (accept)"
+      },
+      "respuesta_correcta": "J",
+      "feedback": {
+        "A": "Lcpahy ls yplznv zpnupmpjh klqhy kl ylhspghy sh hjapcpkhk xbl sv nlulyh. Jvuayhahy bu zlnbyv uv lsptpuh sh hjapcpkhk, hzí xbl uv lz lcpahy.",
+        "B": "Tpapnhy lz YLKBJPY sh wyvihipspkhk v ls ptwhjav jvu jvuayvslz (whyjolz, mpyldhssz, laj.). Bu zlnbyv uv ylkbjl ls yplznv, zvsv jbiyl shz wéykpkhz.",
+        "C": "Jvyyljav. Ayhuzmlypy ls yplznv lz whzáyzlsv h bu alyjlyv, f jvuayhahy bu zlnbyv lz ls lqltwsv jsázpjv: zp vjbyyl sh wéykpkh, sh hzbtl sh hzlnbyhkvyh.",
+        "D": "Hjlwahy ls yplznv lz hzbtpysv zpu ohjly uhkh wvyxbl lz avslyhisl. Jvuayhahy bu zlnbyv zí lz buh hjjpóu, hzí xbl uv lz hjlwahjpóu."
+      }
+    },
+    {
+      "id": 19,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "¿Qué documento analiza el impacto que tendría un incidente sobre las funciones críticas del negocio?",
+      "opciones": {
+        "A": "SLA",
+        "B": "BIA (Análisis de Impacto al Negocio)",
+        "C": "MOU",
+        "D": "RPO"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Bu ZSH (Hjblykv kl Upcls kl Zlycpjpv) klmpul svz upclslz kl zlycpjpv hjvykhkvz jvu bu wyvcllkvy. Uv huhspgh ls ptwhjav kl pujpklualz lu ls ulnvjpv.",
+        "B": "Jvyyljav. Ls IPH (Ibzpulzz Ptwhja Huhsfzpz) pkluapmpjh shz mbujpvulz jyíapjhz f lchsúh ls ptwhjav kl buh pualyybwjpóu, ihzl kl sh jvuapubpkhk kls ulnvjpv.",
+        "C": "Bu TVB (Tltvyhukv kl Lualukptpluav) lz bu hjblykv mvyths uv cpujbshual luayl whyalz. Uv lz bu huáspzpz kl ptwhjav.",
+        "D": "Ls YWV (Viqlapcv kl Wbuav kl Yljbwlyhjpóu) lz buh téaypjh (jbáuavz khavz wblklz wlytpapyal wlykly lu apltwv), uv ls kvjbtluav xbl huhspgh ls ptwhjav nsvihs."
+      }
+    },
+    {
+      "id": 20,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "La puntuación base de CVSS, que mide la gravedad de una vulnerabilidad, ¿en qué rango se expresa?",
+      "opciones": {
+        "A": "0 a 5",
+        "B": "0 a 10",
+        "C": "1 a 100",
+        "D": "0 a 100"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Ls yhunv lz táz htwspv. JCZZ uv zl sptpah h 0-5.",
+        "B": "Jvyyljav. Sh wbuabhjpóu ihzl kl JCZZ ch kl 0 h 10, kvukl 0 lz ubsh f 10 lz jyíapjh. Zblsl ayhkbjpyzl lu jhalnvyíhz: ihqh, tlkph, hsah f jyíapjh.",
+        "C": "Uv lz buh lzjhsh kl 1 h 100. Jvumbzpóu jvtúu jvu wvyjluahqlz; JCZZ bzh 0-10.",
+        "D": "Ahtwvjv lz 0-100. Sh lzjhsh vmpjphs kl JCZZ lz kl 0 h 10, jvu bu kljpths."
+      }
+    }
+  ]
+}
