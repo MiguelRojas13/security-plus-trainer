@@ -435,6 +435,21 @@
     lastAttemptId: null
   };
 
+  // Exámenes cargados automáticamente desde examenes/index.json (ver loadRemoteExams).
+  // No se persisten en localStorage: se vuelven a obtener del repositorio en cada carga.
+  var remoteExams = [];
+
+  // Combina los exámenes importados manualmente (persistidos) con los cargados desde el
+  // repositorio, sin duplicar id. Si un id existe en ambos, gana el importado manualmente.
+  function getAllExams(){
+    var combined = state.exams.slice();
+    remoteExams.forEach(function(ex){
+      var yaExiste = combined.some(function(e){ return e.id === ex.id; });
+      if(!yaExiste) combined.push(ex);
+    });
+    return combined;
+  }
+
   /* ============================================================
      IMPORTACIÓN / VALIDACIÓN DE EXÁMENES
      ============================================================ */
@@ -556,6 +571,42 @@
       render();
     };
     reader.readAsText(file, 'utf-8');
+  }
+
+  // Carga automática de exámenes publicados en el repositorio (examenes/index.json).
+  // Usa SIEMPRE rutas relativas (sin "/" inicial): el sitio puede servirse desde un
+  // subdirectorio en GitHub Pages, y una ruta absoluta apuntaría al dominio raíz.
+  // Si el fetch falla (por ejemplo al abrir el archivo con file://, donde los navegadores
+  // bloquean fetch por CORS), la app sigue funcionando solo con la importación manual:
+  // no se muestra ningún error al usuario, solo un aviso discreto en la consola.
+  function loadRemoteExams(){
+    fetch('examenes/index.json').then(function(res){
+      if(!res.ok) throw new Error('examenes/index.json respondió ' + res.status);
+      return res.json();
+    }).then(function(indice){
+      if(!Array.isArray(indice)) throw new Error('examenes/index.json no es un array.');
+      var pendientes = indice.map(function(entrada){
+        if(!entrada || typeof entrada.archivo !== 'string' || !entrada.archivo.trim()){
+          return Promise.resolve(null);
+        }
+        return fetch('examenes/' + entrada.archivo).then(function(res){
+          if(!res.ok) throw new Error('respondió ' + res.status);
+          return res.json();
+        }).then(function(raw){
+          return importExamFromRaw(raw);
+        }).catch(function(err){
+          console.warn('No se pudo cargar el examen del repositorio "' + entrada.archivo + '": ' + err.message);
+          return null;
+        });
+      });
+      return Promise.all(pendientes);
+    }).then(function(exams){
+      remoteExams = exams.filter(function(ex){ return ex !== null; });
+      render();
+    }).catch(function(err){
+      // Normal si se abre con file:// o si aún no existe examenes/index.json.
+      console.warn('No se pudo cargar el índice de exámenes del repositorio: ' + err.message + '. La importación manual sigue disponible.');
+    });
   }
 
   /* ============================================================
@@ -761,16 +812,17 @@
   }
 
   function renderImportar(){
+    var todosLosExamenes = getAllExams();
     var examListHtml;
-    if(state.exams.length){
-      examListHtml = '<ul class="exam-list">' + state.exams.map(function(ex){
+    if(todosLosExamenes.length){
+      examListHtml = '<ul class="exam-list">' + todosLosExamenes.map(function(ex){
         return '<li class="exam-card"><div class="exam-card__body">' +
           '<h2 class="exam-card__title">' + escapeHtml(ex.titulo) + '</h2>' +
           '<p class="exam-card__meta">' + ex.preguntas.length + ' pregunta(s) · id: ' + escapeHtml(ex.id) + ' · versión ' + escapeHtml(String(ex.version)) + '</p>' +
           '</div></li>';
       }).join('') + '</ul>';
     }else{
-      examListHtml = '<p class="empty-state">Todavía no hay exámenes importados en esta plataforma.</p>';
+      examListHtml = '<p class="empty-state">Todavía no hay exámenes disponibles en esta plataforma.</p>';
     }
 
     var messageHtml = ui.importMessage
@@ -791,11 +843,12 @@
   }
 
   function renderExamenes(){
+    var todosLosExamenes = getAllExams();
     var body;
-    if(state.exams.length === 0){
-      body = '<p class="empty-state">Todavía no has importado ningún examen. Ve a la sección "Importar" para añadir uno.</p>';
+    if(todosLosExamenes.length === 0){
+      body = '<p class="empty-state">Todavía no hay exámenes disponibles. Se cargan automáticamente desde el repositorio, o puedes importar uno manualmente desde la sección "Importar".</p>';
     }else{
-      body = '<ul class="exam-list">' + state.exams.map(function(ex){
+      body = '<ul class="exam-list">' + todosLosExamenes.map(function(ex){
         var attempts = state.attempts
           .filter(function(a){ return a.profileId === state.activeProfileId && a.examId === ex.id; })
           .sort(function(a, b){ return b.timestamp - a.timestamp; });
@@ -821,7 +874,7 @@
   }
 
   function renderRealizar(){
-    var exam = state.exams.find(function(ex){ return ex.id === ui.inProgress.examId; });
+    var exam = getAllExams().find(function(ex){ return ex.id === ui.inProgress.examId; });
     if(!exam){ state.currentView = 'examenes'; return renderExamenes(); }
 
     var total = exam.preguntas.length;
@@ -896,7 +949,7 @@
   function renderResultado(){
     var attempt = state.attempts.find(function(a){ return a.id === ui.lastAttemptId; });
     if(!attempt){ state.currentView = 'examenes'; return renderExamenes(); }
-    var exam = state.exams.find(function(ex){ return ex.id === attempt.examId; });
+    var exam = getAllExams().find(function(ex){ return ex.id === attempt.examId; });
     if(!exam){ state.currentView = 'examenes'; return renderExamenes(); }
 
     var itemsHtml = attempt.detalle.map(function(d, idx){
@@ -1069,7 +1122,7 @@
       }
 
       case 'start-exam': {
-        var exam = state.exams.find(function(ex){ return ex.id === target.dataset.examId; });
+        var exam = getAllExams().find(function(ex){ return ex.id === target.dataset.examId; });
         if(!exam) return;
         ui.inProgress = { examId: exam.id, answers: {} };
         ui.realizarWarning = null;
@@ -1095,7 +1148,7 @@
 
       case 'submit-exam': {
         if(!ui.inProgress) return;
-        var examToSubmit = state.exams.find(function(ex){ return ex.id === ui.inProgress.examId; });
+        var examToSubmit = getAllExams().find(function(ex){ return ex.id === ui.inProgress.examId; });
         if(!examToSubmit) return;
         var totalQ = examToSubmit.preguntas.length;
         var answeredQ = Object.keys(ui.inProgress.answers).length;
@@ -1128,7 +1181,7 @@
       }
 
       case 'retry-exam': {
-        var examToRetry = state.exams.find(function(ex){ return ex.id === target.dataset.examId; });
+        var examToRetry = getAllExams().find(function(ex){ return ex.id === target.dataset.examId; });
         if(!examToRetry) return;
         ui.inProgress = { examId: examToRetry.id, answers: {} };
         ui.lastAttemptId = null;
@@ -1185,6 +1238,7 @@
     app.addEventListener('change', onChange);
     app.addEventListener('submit', onSubmit);
     render();
+    loadRemoteExams();
   });
 })();
 </script>

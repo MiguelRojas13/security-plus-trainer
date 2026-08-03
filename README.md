@@ -21,18 +21,32 @@ Al abrir la plataforma por primera vez se te pedirá crear un perfil. La idea es
 - **Seleccionar**: haz clic en la tarjeta de un perfil para activarlo. Puedes cambiar de perfil en cualquier momento desde el botón "Cambiar perfil" del menú superior.
 - **Borrar**: el icono 🗑 de cada tarjeta elimina el perfil y **todo su histórico** (pide confirmación antes de hacerlo). No afecta a los exámenes importados, que son compartidos por todos los perfiles.
 
-### 2. Importar exámenes
+### 2. Exámenes disponibles: automáticos y manuales
 
-Desde la pestaña "Importar", pulsa "Elegir archivo .json" y selecciona un examen con el formato descrito más abajo. La plataforma:
+Hay dos formas de que un examen aparezca en la lista de "Exámenes", y ambas conviven sin problema:
+
+**a) Carga automática desde el repositorio.** Al iniciar, la plataforma hace `fetch('examenes/index.json')` (ruta **relativa**, sin `/` inicial — necesario porque el sitio puede servirse desde un subdirectorio en GitHub Pages) y, por cada entrada de ese índice, obtiene el `.json` correspondiente dentro de [`examenes/`](examenes/), lo descifra y lo añade a la lista, disponible para todos los perfiles. No hace falta hacer nada: si el repositorio incluye exámenes en `examenes/` y están listados en `examenes/index.json`, aparecen solos.
+
+Esta carga es best-effort y nunca rompe la app: si `examenes/index.json` no existe, no responde, o el sitio se abre con `file://` (donde los navegadores suelen bloquear `fetch` por CORS), la plataforma simplemente sigue funcionando solo con lo que se importe manualmente — sin mostrar ningún error al usuario (queda un aviso discreto en la consola del navegador, para depurar). Lo mismo si un examen individual del índice falla al cargarse: los demás se cargan igual.
+
+El formato de `examenes/index.json` es un array simple:
+
+```json
+[
+  { "archivo": "diagnostico-01.json", "id": "diagnostico-01", "titulo": "Diagnóstico inicial SY0-701" }
+]
+```
+
+**b) Importación manual.** Desde la pestaña "Importar", pulsa "Elegir archivo .json" y selecciona un examen con el formato descrito más abajo. La plataforma:
 
 1. Valida que el archivo tenga la estructura correcta.
 2. Descifra automáticamente `respuesta_correcta` y la retroalimentación de cada pregunta (cifrado César, ver más abajo) — ya sea el `feedback` por opción (formato recomendado) o el campo `explicacion` único (formato antiguo, ver [Retrocompatibilidad](#retrocompatibilidad-formato-antiguo)).
 3. Comprueba que la respuesta descifrada coincide con una de las opciones — si no coincide, avisa con un error claro (normalmente indica que el archivo no está cifrado con César +7 o está corrupto).
 4. Guarda el examen ya descifrado en `localStorage`, disponible para **todos** los perfiles de esta plataforma.
 
-Si importas un archivo con un `id` de examen que ya existe, se actualiza (sobrescribe) ese examen conservando el histórico de intentos ya registrado.
+Si importas un archivo con un `id` de examen que ya existe **en tus importaciones manuales**, se actualiza (sobrescribe) ese examen conservando el histórico de intentos ya registrado.
 
-La carpeta [`examenes/`](examenes/) se entrega vacía a propósito — los archivos de examen se generan y se prueban por separado.
+**Sin duplicados entre ambas vías**: si un examen cargado automáticamente del repositorio tiene el mismo `id` que uno importado manualmente, no se duplica en la lista — se muestra la versión importada manualmente.
 
 ### 3. Resolver un examen
 
@@ -203,7 +217,11 @@ El cifrado César usado aquí **no es un mecanismo de seguridad**. Cualquiera co
 ## Estructura del proyecto
 
 ```
-plataforma.html   → toda la aplicación (HTML + CSS + JS)
-README.md         → este archivo
-examenes/         → carpeta vacía donde se colocan los .json de examen (no se incluye ninguno de ejemplo)
+plataforma.html          → toda la aplicación (HTML + CSS + JS)
+README.md                → este archivo
+examenes/                → exámenes .json cargados automáticamente al iniciar
+examenes/index.json      → índice de exámenes disponibles (archivo, id, título)
+examenes/<archivo>.json  → cada examen, con las mismas claves que un examen importado manualmente
 ```
+
+Para añadir un examen a la carga automática: coloca el `.json` (con el formato descrito abajo) dentro de `examenes/` y agrega una entrada en `examenes/index.json` con su `archivo`, `id` y `titulo`.
