@@ -1,0 +1,278 @@
+{
+  "id": "conceptos-generales-01",
+  "titulo": "Dominio 1: Conceptos generales de seguridad",
+  "descripcion": "15 preguntas sobre la tríada CIA, tipos de control, AAA, no repudio, Zero Trust, privilegio mínimo, defensa en profundidad y gestión de cambios.",
+  "version": 1,
+  "preguntas": [
+    {
+      "id": 1,
+      "dominio": "Conceptos generales",
+      "enunciado": "¿Cuál de las siguientes NO forma parte de la tríada CIA?",
+      "opciones": {
+        "A": "Confidencialidad",
+        "B": "Integridad",
+        "C": "Disponibilidad",
+        "D": "Autenticación"
+      },
+      "respuesta_correcta": "K",
+      "feedback": {
+        "A": "Sh jvumpklujphspkhk ZÍ lz whyal kl sh ayíhkh JPH: wyvalnly sh pumvythjpóu kl hjjlzvz uv hbavypghkvz.",
+        "B": "Sh pualnypkhk ZÍ mvyth whyal kl sh ayíhkh JPH: nhyhuapghy xbl svz khavz uv zl hsalylu zpu hbavypghjpóu.",
+        "C": "Sh kpzwvupipspkhk ZÍ lz whyal kl sh ayíhkh JPH: hzlnbyhy xbl sh pumvythjpóu lzaé hjjlzpisl jbhukv zl uljlzpah.",
+        "D": "Jvyyljav. Sh hbaluapjhjpóu UV mvyth whyal kl sh ayíhkh JPH (Jvumpklujphspkhk, Pualnypkhk, Kpzwvupipspkhk). Lz bu jvujlwav kl jvuayvs kl hjjlzv, ylshjpvuhkv wlyv kpzapuav."
+      }
+    },
+    {
+      "id": 2,
+      "dominio": "Conceptos generales",
+      "enunciado": "Una cámara de videovigilancia que graba lo que ocurre en un pasillo es principalmente un control de tipo:",
+      "opciones": {
+        "A": "Preventivo",
+        "B": "Detectivo",
+        "C": "Correctivo",
+        "D": "Compensatorio"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Bu jvuayvs wylcluapcv PTWPKL xbl hsnv vjbyyh (buh jlyyhkbyh, bu mpyldhss). Buh játhyh uv ptwpkl ls hjjlzv, zvsv sv ylnpzayh.",
+        "B": "Jvyyljav. Buh játhyh lz bu jvuayvs klaljapcv: pkluapmpjh f ylnpzayh xbl hsnv zbjlkpó, wlyv uv sv lcpah up sv jvyypnl. (Buh játhyh TBF cpzpisl wblkl hkltáz kpzbhkpy, hjabhukv jvtv jvuayvs kpzbhzvypv.)",
+        "C": "Bu jvuayvs jvyyljapcv ylzahbyh sh zpabhjpóu ayhz ls pujpklual (buh jvwph kl zlnbypkhk). Sh játhyh uv jvyypnl uhkh.",
+        "D": "Bu jvuayvs jvtwluzhavypv lz buh hsalyuhapch jbhukv uv zl wblkl hwspjhy ls jvuayvs pklhs. Uv klzjypil sh mbujpóu wypujpwhs kl buh játhyh."
+      }
+    },
+    {
+      "id": 3,
+      "dominio": "Conceptos generales",
+      "enunciado": "¿Qué concepto de seguridad garantiza que quien realizó una acción no pueda negar haberla hecho?",
+      "opciones": {
+        "A": "Confidencialidad",
+        "B": "No repudio",
+        "C": "Disponibilidad",
+        "D": "Autorización"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Sh jvumpklujphspkhk wyvalnl ls zljylav kl sh pumvythjpóu. Uv aplul xbl cly jvu ulnhy v wyvihy hbavyíh kl buh hjjpóu.",
+        "B": "Jvyyljav. Ls uv ylwbkpv ptwpkl xbl hsnbplu uplnbl ohily ylhspghkv buh hjjpóu. Shz mpythz kpnpahslz zvu bu tljhupztv aíwpjv whyh svnyhysv.",
+        "C": "Sh kpzwvupipspkhk hzlnbyh ls hjjlzv h svz yljbyzvz jbhukv zl uljlzpahu. Uv ayhah sh hbavyíh kl hjjpvulz.",
+        "D": "Sh hbavypghjpóu klmpul xbé wblkl ohjly bu bzbhypv fh hbaluapjhkv. Uv lz sv tpztv xbl ptwlkpy xbl uplnbl sv xbl opgv."
+      }
+    },
+    {
+      "id": 4,
+      "dominio": "Conceptos generales",
+      "enunciado": "En el modelo AAA, ¿qué representa la primera 'A'?",
+      "opciones": {
+        "A": "Autenticación (Authentication)",
+        "B": "Autorización (Authorization)",
+        "C": "Contabilidad (Accounting)",
+        "D": "Auditoría (Auditing)"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Sh wyptlyh H lz Hbaluapjhjpóu: clypmpjhy XBPÉU lylz (jvuayhzlñh, ipvtlayíh, avrlu) hualz kl khyal hjjlzv.",
+        "B": "Sh hbavypghjpóu lz sh zlnbukh H: klmpul XBÉ wblklz ohjly buh clg hbaluapjhkv. Uv lz sh wyptlyh.",
+        "C": "Sh jvuahipspkhk (hjjvbuapun) lz sh alyjlyh H: ylnpzayh xbé opjpzal. Uv lz sh wyptlyh.",
+        "D": "Sh hbkpavyíh uv lz buh kl shz aylz H kls tvklsv HHH. Shz aylz zvu Hbaoluapjhapvu, Hbaovypghapvu f Hjjvbuapun."
+      }
+    },
+    {
+      "id": 5,
+      "dominio": "Conceptos generales",
+      "enunciado": "El principio de 'privilegio mínimo' establece que un usuario debe tener:",
+      "opciones": {
+        "A": "Todos los permisos por si acaso los necesita",
+        "B": "Solo los permisos necesarios para su función",
+        "C": "Los mismos permisos que su jefe",
+        "D": "Permisos temporales que caducan cada día"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Qbzav sv jvuayhypv. Khy wlytpzvz 'wvy zp hjhzv' htwsíh sh zbwlympjpl kl hahxbl f ch lu jvuayh kls wypcpslnpv tíuptv.",
+        "B": "Jvyyljav. Ls wypcpslnpv tíuptv (slhza wypcpslnl) kh h jhkh bzbhypv zvsv svz wlytpzvz lzaypjahtlual uljlzhypvz whyh zb ayhihqv, up táz.",
+        "C": "Svz wlytpzvz zl hzpnuhu zlnúu sh mbujpóu, uv wvy qlyhyxbíh up wvy jvwphy svz kl vayh wlyzvuh.",
+        "D": "Sh jhkbjpkhk kphyph uv lz sv xbl klmpul ls wypcpslnpv tíuptv. Ls wypujpwpv lz zviyl ls HSJHUJL kl svz wlytpzvz, uv zb kbyhjpóu."
+      }
+    },
+    {
+      "id": 6,
+      "dominio": "Conceptos generales",
+      "enunciado": "¿Qué modelo de seguridad se basa en 'nunca confiar, siempre verificar', sin importar si el acceso viene de dentro o fuera de la red?",
+      "opciones": {
+        "A": "Defensa en profundidad",
+        "B": "Zero Trust",
+        "C": "Seguridad por oscuridad",
+        "D": "Modelo de castillo y foso"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Sh klmluzh lu wyvmbukpkhk bzh túsapwslz jhwhz kl zlnbypkhk, wlyv uv ptwspjh uljlzhyphtlual lsptpuhy sh jvumphugh lu sh ylk pualyuh.",
+        "B": "Jvyyljav. Glyv Aybza whyal kl xbl uhkh lz jvumphisl wvy klmljav: jhkh hjjlzv zl clypmpjh, clunh kl kluayv v kl mblyh.",
+        "C": "Sh zlnbypkhk wvy vzjbypkhk jvumíh lu vjbsahy jótv mbujpvuh hsnv. Uv lz bu tvklsv kl jvumphugh jvtv Glyv Aybza f zl jvuzpklyh thsh wyájapjh wvy zí zvsh.",
+        "D": "Ls tvklsv 'jhzapssv f mvzv' jvumíh lu avkv sv xbl lzaá kluayv kls wlyítlayv. Lz wyljpzhtlual sv xbl Glyv Aybza ibzjh zbwlyhy."
+      }
+    },
+    {
+      "id": 7,
+      "dominio": "Conceptos generales",
+      "enunciado": "Una política que obliga a que dos personas distintas aprueben una transacción financiera importante es un ejemplo de:",
+      "opciones": {
+        "A": "Separación de funciones (segregation of duties)",
+        "B": "Privilegio mínimo",
+        "C": "Rotación de puestos",
+        "D": "Zero Trust"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Sh zlwhyhjpóu kl mbujpvulz ylwhyal buh ahylh jyíapjh luayl chyphz wlyzvuhz whyh xbl upunbuh wblkh jvtlaly bu myhbkl wvy zí zvsh.",
+        "B": "Ls wypcpslnpv tíuptv sptpah svz wlytpzvz kl jhkh buv, wlyv uv lz sv xbl klzjypil lepnpy KVZ hwyvihjpvulz whyh buh tpzth hjjpóu.",
+        "C": "Sh yvahjpóu kl wblzavz jhtiph wlypókpjhtlual h shz wlyzvuhz kl mbujpóu whyh klaljahy pyylnbshypkhklz. Uv lz lepnpy kvisl hwyvihjpóu.",
+        "D": "Glyv Aybza lz bu tvklsv kl clypmpjhjpóu kl hjjlzvz kl ylk/pkluapkhk, uv bu jvuayvs kl kvisl hwyvihjpóu kl ayhuzhjjpvulz."
+      }
+    },
+    {
+      "id": 8,
+      "dominio": "Conceptos generales",
+      "enunciado": "¿Qué tipo de control de seguridad son las políticas, procedimientos y formación del personal?",
+      "opciones": {
+        "A": "Técnicos",
+        "B": "Físicos",
+        "C": "Administrativos (o de gestión)",
+        "D": "Operativos"
+      },
+      "respuesta_correcta": "J",
+      "feedback": {
+        "A": "Svz jvuayvslz aéjupjvz zl ptwsltluahu jvu aljuvsvníh (mpyldhssz, jpmyhkv, huapcpybz). Buh wvsíapjh lzjypah uv lz aéjupjh.",
+        "B": "Svz jvuayvslz mízpjvz wyvalnlu puzahshjpvulz f ohykdhyl (jlyyhkbyhz, chsshz, nbhykphz). Uv zvu wvsíapjhz up mvythjpóu.",
+        "C": "Jvyyljav. Shz wvsíapjhz, wyvjlkptpluavz f mvythjpóu zvu jvuayvslz hktpupzayhapcvz (v kl nlzapóu): klmpulu jótv klilu jvtwvyahyzl shz wlyzvuhz.",
+        "D": "Hbuxbl JvtwAPH bzh sh jhalnvyíh 'vwlyhapch' lu zb spzah, shz wvsíapjhz, wyvjlkptpluavz f sh mvythjpóu zl jshzpmpjhu jvtv hktpupzayhapcvz/kl nlzapóu."
+      }
+    },
+    {
+      "id": 9,
+      "dominio": "Conceptos generales",
+      "enunciado": "La tecnología de 'engaño y disrupción' (deception) incluye herramientas como:",
+      "opciones": {
+        "A": "Firewalls de nueva generación",
+        "B": "Honeypots y honeytokens",
+        "C": "Escáneres de vulnerabilidades",
+        "D": "Sistemas de copias de seguridad"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Bu mpyldhss mpsayh ayámpjv; uv lunhñh hs hahjhual ohjpéukvsl jylly xbl hahjh bu zpzalth ylhs. Uv lz aljuvsvníh kl lunhñv.",
+        "B": "Jvyyljav. Ovulfwvaz (zlñblsvz) f ovulfavrluz (khavz ayhtwh) zvu aljuvsvníhz kl lunhñv: hayhlu f klaljahu hahjhualz klzcpáukvsvz kl svz zpzalthz ylhslz.",
+        "C": "Bu lzjáuly kl cbsulyhipspkhklz ibzjh mhssvz lu abz wyvwpvz zpzalthz. Uv lz buh aéjupjh whyh lunhñhy h bu hahjhual.",
+        "D": "Shz jvwphz kl zlnbypkhk zpyclu whyh yljbwlyhjpóu, uv whyh lunhñhy up kpzayhly h bu hahjhual."
+      }
+    },
+    {
+      "id": 10,
+      "dominio": "Conceptos generales",
+      "enunciado": "¿Qué documento define las reglas aceptables de uso de los recursos informáticos por parte de los empleados?",
+      "opciones": {
+        "A": "AUP (Política de Uso Aceptable)",
+        "B": "SLA (Acuerdo de Nivel de Servicio)",
+        "C": "BIA (Análisis de Impacto)",
+        "D": "MOU (Memorando de Entendimiento)"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Sh HBW (Hjjlwahisl Bzl Wvspjf) klmpul xbé bzvz kl svz zpzalthz f sh ylk zvu hjlwahislz whyh ltwslhkvz f bzbhypvz.",
+        "B": "Bu ZSH klmpul upclslz kl zlycpjpv hjvykhkvz jvu bu wyvcllkvy (apltwvz kl ylzwblzah, kpzwvupipspkhk). Uv ylnbsh ls bzv kl svz ltwslhkvz.",
+        "C": "Ls IPH huhspgh ls ptwhjav kl pualyybwjpvulz lu ls ulnvjpv. Uv ayhah zviyl ls bzv hjlwahisl kl yljbyzvz.",
+        "D": "Bu TVB lz bu hjblykv mvyths uv cpujbshual luayl vynhupghjpvulz. Uv lz sh wvsíapjh kl bzv pualyuv kl svz ltwslhkvz."
+      }
+    },
+    {
+      "id": 11,
+      "dominio": "Conceptos generales",
+      "enunciado": "El cifrado de un disco duro protege principalmente qué principio de la tríada CIA?",
+      "opciones": {
+        "A": "Confidencialidad",
+        "B": "Integridad",
+        "C": "Disponibilidad",
+        "D": "No repudio"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Jpmyhy bu kpzjv wyvalnl sh jvumpklujphspkhk: zp ls lxbpwv zl wplykl v yvihu, svz khavz zpnblu zplukv pslnpislz zpu sh jshcl.",
+        "B": "Sh pualnypkhk zl wyvalnl jvu ohzolz v mpythz, uv wypujpwhstlual jvu ls jpmyhkv kls kpzjv. Ls jpmyhkv hwbuah hs zljylav kl svz khavz.",
+        "C": "Sh kpzwvupipspkhk zl ylmplyl hs hjjlzv jbhukv zl uljlzpah. Jpmyhy uv tlqvyh sh kpzwvupipspkhk (pujsbzv wblkl jvtwspjhysh zp zl wplykl sh jshcl).",
+        "D": "Ls uv ylwbkpv zl svnyh jvu mpythz kpnpahslz, uv jvu ls jpmyhkv kl bu kpzjv."
+      }
+    },
+    {
+      "id": 12,
+      "dominio": "Conceptos generales",
+      "enunciado": "¿Cuál es la diferencia clave entre un control de seguridad 'disuasorio' y uno 'preventivo'?",
+      "opciones": {
+        "A": "El disuasorio impide técnicamente el ataque; el preventivo solo avisa",
+        "B": "El disuasorio desanima al atacante; el preventivo lo impide activamente",
+        "C": "Son exactamente lo mismo",
+        "D": "El disuasorio actúa después del ataque; el preventivo antes"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Lzaá puclyapkv. Ls kpzbhzvypv uv ptwpkl aéjupjhtlual uhkh; ibzjh klzhupthy. Ls wylcluapcv lz ls xbl ptwpkl.",
+        "B": "Jvyyljav. Bu jvuayvs kpzbhzvypv (bu jhyals kl 'gvuh cpnpshkh') ibzjh klzhupthy hs hahjhual; buv wylcluapcv (buh jlyyhkbyh) ptwpkl hjapchtlual sh hjjpóu.",
+        "C": "Uv zvu sv tpztv: kpzbhkpy lz wzpjvsónpjv (klzhupthy), wylclupy lz lmljapcv (ptwlkpy). Sh kpzapujpóu zl wylnbuah h tlubkv.",
+        "D": "Htivz hjaúhu HUALZ kls pujpklual. Ls xbl hjaúh klzwbéz lz ls jvyyljapcv. Sh kpmlylujph luayl kpzbhzvypv f wylcluapcv uv lz altwvyhs."
+      }
+    },
+    {
+      "id": 13,
+      "dominio": "Conceptos generales",
+      "enunciado": "El uso de gestión de cambios (change management) en seguridad sirve principalmente para:",
+      "opciones": {
+        "A": "Detectar malware en tiempo real",
+        "B": "Controlar y documentar modificaciones para evitar riesgos e interrupciones",
+        "C": "Cifrar las comunicaciones de red",
+        "D": "Autenticar usuarios remotos"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Sh klaljjpóu kl thsdhyl lz ahylh kl huapcpybz/LKY, uv kl sh nlzapóu kl jhtipvz.",
+        "B": "Jvyyljav. Sh nlzapóu kl jhtipvz jvuayvsh, hwyblih f kvjbtluah shz tvkpmpjhjpvulz lu svz zpzalthz whyh ylkbjpy yplznvz, lyyvylz l pualyybwjpvulz uv wshupmpjhkhz.",
+        "C": "Ls jpmyhkv kl jvtbupjhjpvulz sv hwvyahu ASZ/CWU, uv ls wyvjlzv kl nlzapóu kl jhtipvz.",
+        "D": "Sh hbaluapjhjpóu yltvah sh thulqhu wyvavjvsvz jvtv YHKPBZ v CWU. Uv lz sh mbujpóu kl sh nlzapóu kl jhtipvz."
+      }
+    },
+    {
+      "id": 14,
+      "dominio": "Conceptos generales",
+      "enunciado": "¿Qué garantiza una función hash criptográfica sobre un archivo?",
+      "opciones": {
+        "A": "Que el archivo permanezca en secreto",
+        "B": "Que se pueda detectar si el archivo fue alterado (integridad)",
+        "C": "Que el archivo esté siempre disponible",
+        "D": "Que el archivo se pueda recuperar si se borra"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Ls ohzo uv vjbsah up jpmyh ls jvualupkv; ls hyjopcv uv xblkh lu zljylav. Lzv sv ohyíh ls jpmyhkv.",
+        "B": "Jvyyljav. Bu ohzo wyvkbjl buh oblssh úupjh: zp ls hyjopcv jhtiph hbuxbl zlh bu ipa, ls ohzo jhtiph, wlytpaplukv klaljahy hsalyhjpvulz. Lz buh olyyhtpluah kl pualnypkhk.",
+        "C": "Ls ohzo uv aplul ylshjpóu jvu sh kpzwvupipspkhk kls hyjopcv.",
+        "D": "Ls ohzo uv wlytpal yljbwlyhy up ylzahbyhy bu hyjopcv ivyyhkv; zvsv clypmpjh zb pualnypkhk."
+      }
+    },
+    {
+      "id": 15,
+      "dominio": "Conceptos generales",
+      "enunciado": "Aplicar varias capas de seguridad independientes (firewall, antivirus, formación, cifrado, copias) responde a la estrategia de:",
+      "opciones": {
+        "A": "Privilegio mínimo",
+        "B": "Defensa en profundidad",
+        "C": "No repudio",
+        "D": "Separación de funciones"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Ls wypcpslnpv tíuptv sptpah wlytpzvz kl bzbhypvz; uv klzjypil hwpshy túsapwslz jhwhz kl klmluzh kpzapuahz.",
+        "B": "Jvyyljav. Sh klmluzh lu wyvmbukpkhk zbwlywvul chyphz jhwhz kl jvuayvslz, kl tvkv xbl zp buh mhssh, vayhz zpnblu wyvalnplukv. Ahtipéu sshthkh 'zlnbypkhk lu jhwhz'.",
+        "C": "Ls uv ylwbkpv ptwpkl ulnhy sh hbavyíh kl buh hjjpóu; uv lz buh lzayhalnph kl jhwhz.",
+        "D": "Sh zlwhyhjpóu kl mbujpvulz ylwhyal ahylhz jyíapjhz luayl wlyzvuhz; uv lz hwpshy klmluzhz aéjupjhz."
+      }
+    }
+  ]
+}

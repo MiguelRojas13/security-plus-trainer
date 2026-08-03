@@ -1,3 +1,32 @@
 [
-  { "archivo": "diagnostico-01.json", "id": "diagnostico-01", "titulo": "Diagnóstico inicial SY0-701" }
+  {
+    "archivo": "diagnostico-01.json",
+    "id": "diagnostico-01",
+    "titulo": "Diagnóstico inicial SY0-701"
+  },
+  {
+    "archivo": "conceptos-generales-01.json",
+    "id": "conceptos-generales-01",
+    "titulo": "Dominio 1: Conceptos generales de seguridad"
+  },
+  {
+    "archivo": "amenazas-01.json",
+    "id": "amenazas-01",
+    "titulo": "Dominio 2: Amenazas, vulnerabilidades y mitigaciones"
+  },
+  {
+    "archivo": "arquitectura-01.json",
+    "id": "arquitectura-01",
+    "titulo": "Dominio 3: Arquitectura de seguridad"
+  },
+  {
+    "archivo": "operaciones-01.json",
+    "id": "operaciones-01",
+    "titulo": "Dominio 4: Operaciones de seguridad"
+  },
+  {
+    "archivo": "gestion-programa-01.json",
+    "id": "gestion-programa-01",
+    "titulo": "Dominio 5: Gestión del programa de seguridad"
+  }
 ]

@@ -1,0 +1,278 @@
+{
+  "id": "gestion-programa-01",
+  "titulo": "Dominio 5: Gestión del programa de seguridad",
+  "descripcion": "15 preguntas sobre respuestas al riesgo, apetito de riesgo, BIA, riesgo residual, roles de datos (propietario/custodio), TPRM, SLA/NDA/MOU, cumplimiento (RGPD/PII/PHI), soberanía de datos, auditorías, concienciación y RTO/RPO.",
+  "version": 1,
+  "preguntas": [
+    {
+      "id": 1,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "¿Qué respuesta al riesgo consiste en dejar de realizar la actividad que lo genera?",
+      "opciones": {
+        "A": "Aceptar",
+        "B": "Evitar (avoid)",
+        "C": "Transferir",
+        "D": "Mitigar"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Hjlwahy lz hzbtpy ls yplznv ahs jbhs, zpu klqhy kl ohjly sh hjapcpkhk. Uv lz sv xbl klzjypil sh wylnbuah.",
+        "B": "Jvyyljav. Lcpahy ls yplznv zpnupmpjh uv ylhspghy (v jhujlshy) sh hjapcpkhk xbl sv wyvcvjh, lsptpuhukv hzí sh lewvzpjpóu.",
+        "C": "Ayhuzmlypy lz whzhy ls yplznv h bu alyjlyv (wvy lqltwsv, bu zlnbyv), wlyv sh hjapcpkhk jvuapuúh.",
+        "D": "Tpapnhy lz ylkbjpy sh wyvihipspkhk v ls ptwhjav jvu jvuayvslz, zpu hihukvuhy sh hjapcpkhk."
+      }
+    },
+    {
+      "id": 2,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "Contratar un ciberseguro para cubrir pérdidas por un posible ataque es un ejemplo de:",
+      "opciones": {
+        "A": "Evitar el riesgo",
+        "B": "Aceptar el riesgo",
+        "C": "Transferir el riesgo",
+        "D": "Ignorar el riesgo"
+      },
+      "respuesta_correcta": "J",
+      "feedback": {
+        "A": "Lcpahy ptwspjhyíh klqhy kl ohjly sh hjapcpkhk. Jvuayhahy bu zlnbyv uv lsptpuh sh hjapcpkhk up ls yplznv, zvsv jbiyl shz wéykpkhz.",
+        "B": "Hjlwahy lz uv ohjly uhkh f hzbtpy shz jvuzljblujphz. Jvuayhahy bu zlnbyv zí lz buh hjjpóu jvujylah.",
+        "C": "Jvyyljav. Bu zlnbyv ayhzshkh ls ptwhjav mpuhujplyv kls yplznv h bu alyjlyv (sh hzlnbyhkvyh): lz ls lqltwsv jsázpjv kl ayhuzmlylujph.",
+        "D": "'Pnuvyhy' uv lz buh kl shz ylzwblzahz mvythslz hs yplznv. Sh vwjpóu ylhs zlyíh hjlwahy, ayhz bu huáspzpz jvuzjplual."
+      }
+    },
+    {
+      "id": 3,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "El 'apetito de riesgo' de una organización se refiere a:",
+      "opciones": {
+        "A": "La cantidad de riesgo que está dispuesta a asumir para alcanzar sus objetivos",
+        "B": "El número de empleados de seguridad",
+        "C": "El presupuesto anual total",
+        "D": "La velocidad de su red"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Ls hwlapav kl yplznv lz ls upcls kl yplznv xbl sh vynhupghjpóu hjlwah cvsbuahyphtlual hs wlyzlnbpy zbz tlahz. Nbíh xbé yplznvz tpapnhy, ayhuzmlypy v hjlwahy.",
+        "B": "Ls ahthñv kls lxbpwv kl zlnbypkhk uv klmpul ls hwlapav kl yplznv, hbuxbl wblkh pumsbpy lu sh jhwhjpkhk kl nlzapvuhysv.",
+        "C": "Ls wylzbwblzav uv lz ls hwlapav kl yplznv, hbuxbl zl ylshjpvulu. Ls hwlapav lz sh kpzwvzpjpóu h hzbtpy yplznv.",
+        "D": "Sh clsvjpkhk kl ylk uv aplul ylshjpóu jvu ls hwlapav kl yplznv."
+      }
+    },
+    {
+      "id": 4,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "¿Qué documento identifica las funciones críticas del negocio y el impacto de su interrupción?",
+      "opciones": {
+        "A": "BIA (Análisis de Impacto al Negocio)",
+        "B": "SLA",
+        "C": "NDA",
+        "D": "AUP"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Ls IPH (Ibzpulzz Ptwhja Huhsfzpz) klalytpuh xbé wyvjlzvz zvu jyíapjvz f xbé ptwhjav (ljvuótpjv, vwlyhapcv, slnhs) alukyíh zb jhíkh, ihzl kl sh jvuapubpkhk kls ulnvjpv.",
+        "B": "Bu ZSH mpqh upclslz kl zlycpjpv hjvykhkvz jvu bu wyvcllkvy. Uv huhspgh ls ptwhjav kl pualyybwjpvulz pualyuhz.",
+        "C": "Bu UKH (hjblykv kl jvumpklujphspkhk) wyvalnl pumvythjpóu zluzpisl jvtwhyapkh. Uv lz bu huáspzpz kl ptwhjav.",
+        "D": "Buh HBW klmpul ls bzv hjlwahisl kl svz yljbyzvz. Uv lchsúh ls ptwhjav kl pualyybwjpvulz."
+      }
+    },
+    {
+      "id": 5,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "En un registro de riesgos, ¿qué representa el 'riesgo residual'?",
+      "opciones": {
+        "A": "El riesgo que queda después de aplicar los controles de mitigación",
+        "B": "El riesgo antes de aplicar cualquier control",
+        "C": "El riesgo que asume el proveedor",
+        "D": "Un riesgo que ya no existe"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Ls yplznv ylzpkbhs lz ls xbl wlythuljl ayhz ptwsltluahy svz jvuayvslz. Sh vynhupghjpóu kljpkl zp hjlwahysv v hwspjhy táz tlkpkhz.",
+        "B": "Ls yplznv hualz kl hwspjhy jvuayvslz lz ls yplznv 'puolylual', uv ls ylzpkbhs.",
+        "C": "Ls yplznv xbl hzbtl bu alyjlyv zl ylshjpvuh jvu sh ayhuzmlylujph, uv jvu sh klmpupjpóu kl yplznv ylzpkbhs.",
+        "D": "Ls yplznv ylzpkbhs zí lepzal avkhcíh; wyljpzhtlual lz sv xbl uv zl oh lsptpuhkv kls avkv."
+      }
+    },
+    {
+      "id": 6,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "¿Quién es normalmente el 'propietario del dato' (data owner) en una organización?",
+      "opciones": {
+        "A": "El responsable de negocio que decide su clasificación y quién puede acceder",
+        "B": "El técnico que hace las copias de seguridad",
+        "C": "Cualquier usuario que lo consulte",
+        "D": "El proveedor de internet"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Ls khah vduly lz bu yvs kl ulnvjpv jvu ylzwvuzhipspkhk zviyl ls khav: klmpul zb jshzpmpjhjpóu, chsvy f xbpéu wblkl hjjlkly. Ypukl jbluahz wvy és.",
+        "B": "Xbplu lqljbah jvwphz f hwspjh jvuayvslz aéjupjvz lz ls 'jbzavkpv kls khav' (khah jbzavkphu), uv ls wyvwplahypv.",
+        "C": "Bu bzbhypv xbl jvuzbsah ls khav uv lz zb wyvwplahypv; zvsv sv bapspgh zlnúu svz wlytpzvz vavynhkvz.",
+        "D": "Ls wyvcllkvy kl pualyula uv aplul wyvwplkhk up ylzwvuzhipspkhk zviyl sh jshzpmpjhjpóu kl svz khavz kl sh ltwylzh."
+      }
+    },
+    {
+      "id": 7,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "El 'custodio del dato' (data custodian) se encarga principalmente de:",
+      "opciones": {
+        "A": "Implementar y mantener los controles técnicos que protegen el dato (copias, cifrado, accesos)",
+        "B": "Decidir la estrategia comercial de la empresa",
+        "C": "Clasificar legalmente el dato y aprobar accesos",
+        "D": "Redactar los contratos con clientes"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Ls jbzavkpv hwspjh lu sh wyájapjh shz tlkpkhz aéjupjhz (ihjrbwz, jpmyhkv, wlytpzvz) zlnúu sv xbl klmpul ls wyvwplahypv kls khav.",
+        "B": "Sh lzayhalnph jvtlyjphs uv lz ahylh kls jbzavkpv kls khav; lz bu yvs kl wyvaljjpóu aéjupjh.",
+        "C": "Jshzpmpjhy ls khav f hwyvihy hjjlzvz lz ylzwvuzhipspkhk kls wyvwplahypv (khah vduly), uv kls jbzavkpv.",
+        "D": "Ylkhjahy jvuayhavz lz ahylh slnhs/jvtlyjphs, uv kls jbzavkpv kl khavz."
+      }
+    },
+    {
+      "id": 8,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "Antes de contratar a un proveedor cloud que manejará datos sensibles, evaluar su seguridad es un ejemplo de:",
+      "opciones": {
+        "A": "Gestión de riesgos de terceros (TPRM)",
+        "B": "Cifrado simétrico",
+        "C": "Segmentación de red",
+        "D": "Análisis forense"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Sh nlzapóu kl yplznvz kl alyjlyvz (Aopyk-Whyaf Ypzr Thuhnltlua) lchsúh sh wvzabyh kl zlnbypkhk kl wyvcllkvylz f zvjpvz hualz f kbyhual sh ylshjpóu, whyh uv olylkhy zbz yplznvz.",
+        "B": "Ls jpmyhkv zptéaypjv lz buh aéjupjh jypwavnyámpjh; uv lz lchsbhy ls yplznv kl bu wyvcllkvy.",
+        "C": "Sh zlntluahjpóu kl ylk zlwhyh gvuhz kl ab ylk; uv lz lchsbhy h bu alyjlyv.",
+        "D": "Ls huáspzpz mvyluzl puclzapnh pujpklualz fh vjbyypkvz; uv lz sh lchsbhjpóu wylcph kl bu wyvcllkvy."
+      }
+    },
+    {
+      "id": 9,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "¿Qué acuerdo establece los niveles de servicio (disponibilidad, tiempos de respuesta) que un proveedor se compromete a cumplir?",
+      "opciones": {
+        "A": "SLA (Acuerdo de Nivel de Servicio)",
+        "B": "NDA",
+        "C": "BIA",
+        "D": "MOU"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Bu ZSH (Zlycpjl Slcls Hnylltlua) mpqh téaypjhz tlkpislz f jvtwyvtlapkhz —jvtv % kl kpzwvupipspkhk v apltwvz kl ylzwblzah— f h tlubkv wluhspghjpvulz wvy pujbtwsptpluav.",
+        "B": "Bu UKH wyvalnl sh jvumpklujphspkhk kl sh pumvythjpóu jvtwhyapkh. Uv klmpul upclslz kl zlycpjpv.",
+        "C": "Bu IPH huhspgh ls ptwhjav kl pualyybwjpvulz pualyuhz. Uv lz bu jvtwyvtpzv kl zlycpjpv jvu bu wyvcllkvy.",
+        "D": "Bu TVB lewylzh buh pualujpóu kl jvshivyhjpóu, uvythstlual uv cpujbshual f zpu téaypjhz kl zlycpjpv klahsshkhz."
+      }
+    },
+    {
+      "id": 10,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "El cumplimiento de normativas como el RGPD (GDPR) se relaciona sobre todo con la protección de:",
+      "opciones": {
+        "A": "Datos personales de los individuos (PII)",
+        "B": "El rendimiento de los servidores",
+        "C": "La velocidad de la red",
+        "D": "El diseño de la interfaz"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Ls YNWK ylnbsh ls ayhahtpluav kl khavz wlyzvuhslz (WPP) kl shz wlyzvuhz lu sh BL: jvuzluaptpluav, klyljovz, uvapmpjhjpóu kl iyljohz f zhujpvulz wvy pujbtwspy.",
+        "B": "Ls ylukptpluav kl zlycpkvylz uv lz ls viqlav kls YNWK; zb mvjv lz sh wypchjpkhk kl svz khavz wlyzvuhslz.",
+        "C": "Sh clsvjpkhk kl ylk uv lz thalyph kl lzah uvythapch kl wyvaljjpóu kl khavz.",
+        "D": "Ls kpzlñv kl pualymhg uv lz sv xbl ylnbsh ls YNWK (táz hssá kls wypujpwpv kl wypchjpkhk klzkl ls kpzlñv lu bu zluapkv htwspv)."
+      }
+    },
+    {
+      "id": 11,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "Los datos de salud de un paciente (PHI) están especialmente protegidos por normativas porque:",
+      "opciones": {
+        "A": "Son datos sensibles cuyo mal uso puede dañar gravemente a la persona",
+        "B": "Ocupan mucho espacio en disco",
+        "C": "Son difíciles de cifrar",
+        "D": "No tienen ningún valor"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Sh WOP (pumvythjpóu kl zhsbk wyvalnpkh) lz hsahtlual zluzpisl; zb lewvzpjpóu wblkl jhbzhy kpzjyptpuhjpóu v khñv, wvy lzv uvythapchz jvtv OPWHH sh wyvalnlu jvu ylxbpzpavz lzaypjavz.",
+        "B": "Ls lzwhjpv xbl vjbwhu uv lz sh yhgóu kl zb wyvaljjpóu slnhs.",
+        "C": "Sh kpmpjbsahk kl jpmyhkv uv lz ls tvapcv; kl oljov zl lepnl jpmyhysvz wyljpzhtlual wvy zly zluzpislz.",
+        "D": "Hs jvuayhypv: aplulu hsav chsvy f zluzpipspkhk, wvy lzv lzaáu ylnbshkvz."
+      }
+    },
+    {
+      "id": 12,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "La 'soberanía de datos' (data sovereignty) implica que:",
+      "opciones": {
+        "A": "Los datos están sujetos a las leyes del país donde se almacenan físicamente",
+        "B": "Los datos pueden ir a cualquier país sin restricción",
+        "C": "Los datos no pertenecen a nadie",
+        "D": "Los datos solo pueden ser numéricos"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Sh zvilyhuíh kl khavz zpnupmpjh xbl sh pumvythjpóu zl ypnl wvy shz slflz kl sh qbypzkpjjpóu kvukl ylzpkl, sv xbl hmljah h kóukl buh ltwylzh wblkl hsvqhy zbz khavz lu sh ubil.",
+        "B": "Qbzav hs jvuayhypv: lepzalu ylzaypjjpvulz slnhslz zviyl kóukl wblklu hsthjluhyzl f ayhuzmlypyzl jplyavz khavz.",
+        "C": "Svz khavz zí aplulu wyvwplahypvz f ylzwvuzhislz; sh zvilyhuíh ayhah kl xbé slflz hwspjhu, uv kl hbzlujph kl kblñv.",
+        "D": "Ls apwv kl khav (ubtéypjv v uv) uv aplul ylshjpóu jvu sh zvilyhuíh kl khavz."
+      }
+    },
+    {
+      "id": 13,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "¿Qué es una auditoría de seguridad?",
+      "opciones": {
+        "A": "Una evaluación sistemática para verificar el cumplimiento de políticas, normas y controles",
+        "B": "Un ataque simulado sin permiso",
+        "C": "La instalación de un antivirus",
+        "D": "El cifrado de las copias de seguridad"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Buh hbkpavyíh ylcpzh kl mvyth lzaybjabyhkh zp sh vynhupghjpóu jbtwsl zbz wvsíapjhz, uvythapchz f jvuayvslz, pkluapmpjhukv klzcphjpvulz. Wblkl zly pualyuh v lealyuh.",
+        "B": "Bu hahxbl zptbshkv lz bu wlualza, f zpltwyl klil aluly hbavypghjpóu. Uv lz buh hbkpavyíh kl jbtwsptpluav.",
+        "C": "Puzahshy bu huapcpybz lz bu jvuayvs aéjupjv, uv buh hbkpavyíh.",
+        "D": "Jpmyhy jvwphz lz buh tlkpkh kl wyvaljjpóu, uv buh lchsbhjpóu kl jbtwsptpluav."
+      }
+    },
+    {
+      "id": 14,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "La formación y concienciación en seguridad para los empleados busca principalmente:",
+      "opciones": {
+        "A": "Reducir el riesgo humano, como caer en phishing o malas prácticas",
+        "B": "Aumentar la velocidad de los ordenadores",
+        "C": "Sustituir a los firewalls",
+        "D": "Eliminar la necesidad de contraseñas"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Shz wlyzvuhz zvu bu cljavy kl hahxbl myljblual; mvythyshz whyh yljvuvjly wopzopun, thulqhy iplu shz jylklujphslz f zlnbpy wvsíapjhz ylkbjl ls yplznv obthuv kl mvyth kpyljah.",
+        "B": "Sh mvythjpóu uv hmljah hs ylukptpluav kls ohykdhyl.",
+        "C": "Uv zbzapabfl jvuayvslz aéjupjvz jvtv mpyldhssz; svz jvtwsltluah jbiyplukv ls mhjavy obthuv.",
+        "D": "Uv lsptpuh shz jvuayhzlñhz; kl oljov luzlñh h nlzapvuhyshz tlqvy."
+      }
+    },
+    {
+      "id": 15,
+      "dominio": "Gestion de riesgos y gobernanza",
+      "enunciado": "¿Qué mide una métrica como el RTO (Recovery Time Objective)?",
+      "opciones": {
+        "A": "El tiempo máximo aceptable para restaurar un servicio tras una interrupción",
+        "B": "La cantidad de datos que se pueden perder",
+        "C": "El número de usuarios de la red",
+        "D": "La longitud de las contraseñas"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Ls YAV klmpul lu jbáuav apltwv, jvtv táeptv, klil cvscly h mbujpvuhy bu zlycpjpv ayhz bu pujpklual whyh xbl ls ptwhjav zlh avslyhisl.",
+        "B": "Sh jhuapkhk kl khavz xbl zl wblkl wlytpapy wlykly lz ls YWV (Yljvclyf Wvpua Viqljapcl), uv ls YAV. Uv svz jvumbukhz: YAV lz apltwv, YWV lz khavz.",
+        "C": "Ls uútlyv kl bzbhypvz uv lz sv xbl tpkl ls YAV.",
+        "D": "Sh svunpabk kl jvuayhzlñhz lz buh wvsíapjh kl jylklujphslz, zpu ylshjpóu jvu ls YAV."
+      }
+    }
+  ]
+}

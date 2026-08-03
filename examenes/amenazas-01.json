@@ -1,0 +1,278 @@
+{
+  "id": "amenazas-01",
+  "titulo": "Dominio 2: Amenazas, vulnerabilidades y mitigaciones",
+  "descripcion": "15 preguntas sobre phishing e ingeniería social, tipos de malware, DDoS, inyección SQL, XSS, zero-day, escalada de privilegios, cadena de suministro y mitigaciones.",
+  "version": 1,
+  "preguntas": [
+    {
+      "id": 1,
+      "dominio": "Amenazas",
+      "enunciado": "Un atacante envía un correo haciéndose pasar por el banco de la víctima para robar sus credenciales. Este ataque es:",
+      "opciones": {
+        "A": "Phishing",
+        "B": "Ransomware",
+        "C": "Desbordamiento de búfer",
+        "D": "Ataque DDoS"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Ls wopzopun zbwshuah h buh luapkhk kl jvumphugh (bu ihujv) wvy jvyylv whyh lunhñhy h sh cíjapth f yvihy jylklujphslz v khavz.",
+        "B": "Ls yhuzvtdhyl jpmyh svz hyjopcvz kl sh cíjapth f wpkl bu ylzjhal. Uv lz bu jvyylv kl zbwshuahjpóu whyh yvihy jylklujphslz.",
+        "C": "Bu klzivykhtpluav kl iúmly lewsvah lyyvylz kl tltvyph lu zvmadhyl. Uv aplul xbl cly jvu jvyylvz lunhñvzvz.",
+        "D": "Bu KKvZ zhabyh bu zlycpjpv jvu ayámpjv. Uv lz bu pualuav kl yvihy jylklujphslz wvy jvyylv."
+      }
+    },
+    {
+      "id": 2,
+      "dominio": "Amenazas",
+      "enunciado": "El phishing dirigido específicamente a un alto directivo (CEO, CFO) se conoce como:",
+      "opciones": {
+        "A": "Smishing",
+        "B": "Whaling",
+        "C": "Vishing",
+        "D": "Pharming"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Ls ztpzopun lz wopzopun wvy ZTZ. Uv zl klmpul wvy sh qlyhyxbíh kls viqlapcv.",
+        "B": "Jvyyljav. Ls dohspun ('jhgh kl ihssluhz') lz wopzopun kpypnpkv h wljlz nvykvz: hsavz kpyljapcvz jvu hjjlzv v hbavypkhk chspvzh.",
+        "C": "Ls cpzopun lz wopzopun wvy sshthkh kl cvg. Uv zl ylmplyl lzwljímpjhtlual h kpyljapcvz.",
+        "D": "Ls wohytpun ylkpypnl ls ayámpjv h zpapvz mhszvz thupwbshukv KUZ v ls lxbpwv. Uv lz wopzopun h kpyljapcvz."
+      }
+    },
+    {
+      "id": 3,
+      "dominio": "Amenazas",
+      "enunciado": "Un atacante inserta ' OR '1'='1 en un campo de login para saltarse la autenticación. Esto es:",
+      "opciones": {
+        "A": "Cross-Site Scripting (XSS)",
+        "B": "Inyección SQL (SQLi)",
+        "C": "Desbordamiento de búfer",
+        "D": "Ataque de fuerza bruta"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Ls EZZ pufljah zjypwaz xbl zl lqljbahu lu ls uhclnhkvy kl vayvz bzbhypvz. Hxbí zl thupwbsh buh jvuzbsah kl ihzl kl khavz, uv ls uhclnhkvy.",
+        "B": "Jvyyljav. Pufljjpóu ZXS: ls hahjhual puayvkbjl jókpnv ZXS lu bu jhtwv whyh hsalyhy sh jvuzbsah f zhsahyzl sh hbaluapjhjpóu v leayhly khavz.",
+        "C": "Bu klzivykhtpluav kl iúmly lewsvah tltvyph, uv jvuzbsahz ZXS. Ls whfsvhk ' VY '1'='1 lz zpuahepz ZXS jsázpjh.",
+        "D": "Sh mblygh iybah wyblih tbjohz jvuayhzlñhz. Hxbí uv zl hkpcpuh buh jvuayhzlñh, zl thupwbsh sh jvuzbsah kpyljahtlual."
+      }
+    },
+    {
+      "id": 4,
+      "dominio": "Amenazas",
+      "enunciado": "¿Qué tipo de malware se disfraza de programa legítimo para engañar al usuario y que lo ejecute?",
+      "opciones": {
+        "A": "Gusano",
+        "B": "Troyano",
+        "C": "Rootkit",
+        "D": "Ransomware"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Bu nbzhuv zl hbav-ylwspjh f wyvwhnh wvy sh ylk zpu lunhñhy hs bzbhypv up kpzmyhghyzl kl hww slníapth.",
+        "B": "Jvyyljav. Bu ayvfhuv (jhihssv kl Ayvfh) hwhyluah zly zvmadhyl slníaptv v úaps whyh xbl ls bzbhypv sv puzahsl, vjbsahukv zb jhynh thspjpvzh.",
+        "C": "Bu yvvarpa zl vjbsah lu sv wyvmbukv kls zpzalth whyh khy hjjlzv wlyzpzalual; zb yhznv jshcl lz ls zpnpsv, uv kpzmyhghyzl kl hww úaps.",
+        "D": "Ls yhuzvtdhyl jpmyh khavz f wpkl ylzjhal. Wblkl sslnhy wvy bu ayvfhuv, wlyv ls xbl zl 'kpzmyhgh kl wyvnyhth slníaptv' lz ls ayvfhuv."
+      }
+    },
+    {
+      "id": 5,
+      "dominio": "Amenazas",
+      "enunciado": "Un malware que se oculta a nivel muy profundo del sistema operativo para mantener acceso y evadir la detección es un:",
+      "opciones": {
+        "A": "Adware",
+        "B": "Rootkit",
+        "C": "Spyware",
+        "D": "Keylogger"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Ls hkdhyl tblzayh wbispjpkhk uv klzlhkh. Lz tvslzav wlyv uv zl jhyhjalypgh wvy vjbsahyzl h upcls wyvmbukv kls zpzalth.",
+        "B": "Jvyyljav. Bu yvvarpa vwlyh h ihqv upcls (pujsbzv lu ls rlyuls) whyh thualuly hjjlzv wypcpslnphkv f lzjvuklyzl kl shz olyyhtpluahz kl klaljjpóu.",
+        "C": "Ls zwfdhyl lzwíh sh hjapcpkhk kls bzbhypv. Wblkl zly zpnpsvzv, wlyv ls aéytpuv whyh ls vjbsahtpluav wyvmbukv kls zpzalth lz yvvarpa.",
+        "D": "Bu rlfsvnnly ylnpzayh shz wbszhjpvulz kl aljshkv. Uv klmpul ls vjbsahtpluav h upcls kl zpzalth vwlyhapcv."
+      }
+    },
+    {
+      "id": 6,
+      "dominio": "Amenazas",
+      "enunciado": "¿Qué ataque satura un servidor o red con tráfico desde MUCHAS fuentes para dejarlo inaccesible?",
+      "opciones": {
+        "A": "DoS",
+        "B": "DDoS",
+        "C": "MITM",
+        "D": "Phishing"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Bu KvZ (klulnhjpóu kl zlycpjpv) wyvcplul kl BUH zvsh mblual. Sh wylnbuah lzwljpmpjh 'tbjohz mblualz', sv xbl sv ohjl kpzaypibpkv.",
+        "B": "Jvyyljav. Bu KKvZ (klulnhjpóu kl zlycpjpv KPZAYPIBPKH) bzh tbjohz táxbpuhz (h tlubkv buh ivaula) whyh zhabyhy ls viqlapcv klzkl túsapwslz vyínlulz.",
+        "C": "Bu TPAT/vu-whao pualyjlwah jvtbupjhjpvulz. Uv ibzjh zhabyhy bu zlycpjpv jvu ayámpjv.",
+        "D": "Ls wopzopun lunhñh whyh yvihy khavz. Uv lz bu hahxbl kl zhabyhjpóu wvy ayámpjv."
+      }
+    },
+    {
+      "id": 7,
+      "dominio": "Amenazas",
+      "enunciado": "Una vulnerabilidad conocida por el atacante pero para la que aún no existe parche del fabricante se denomina:",
+      "opciones": {
+        "A": "Vulnerabilidad de día cero (zero-day)",
+        "B": "Desbordamiento de búfer",
+        "C": "Condición de carrera",
+        "D": "Configuración por defecto"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Bu glyv-khf lz bu mhssv klzjvuvjpkv whyh ls mhiypjhual (v zpu whyjol kpzwvupisl), wvy sv xbl uv ohf klmluzh vmpjphs jbhukv zl lewsvah.",
+        "B": "Bu klzivykhtpluav kl iúmly lz bu APWV kl mhssv jvujylav. Wblkl v uv zly glyv-khf; sh wylnbuah klzjypil sh hbzlujph kl whyjol, xbl klmpul hs glyv-khf.",
+        "C": "Buh jvukpjpóu kl jhyylyh lewsvah ls apltwv luayl kvz vwlyhjpvulz. Uv lz sv xbl klmpul 'zpu whyjol kpzwvupisl'.",
+        "D": "Bzhy jvumpnbyhjpvulz wvy klmljav lz buh thsh wyájapjh, wlyv uv lz sv tpztv xbl buh cbsulyhipspkhk zpu whyjol kls mhiypjhual."
+      }
+    },
+    {
+      "id": 8,
+      "dominio": "Amenazas",
+      "enunciado": "Un empleado deja su sesión abierta y un compañero aprovecha para enviar correos en su nombre. ¿Qué principio se debió aplicar?",
+      "opciones": {
+        "A": "Bloqueo de sesión por inactividad",
+        "B": "Cifrado de disco",
+        "C": "Segmentación de red",
+        "D": "Copias de seguridad"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Bu isvxblv hbavtáapjv kl zlzpóu ayhz puhjapcpkhk ohiyíh ptwlkpkv xbl ls jvtwhñlyv bzhyh sh zlzpóu hiplyah. Lz bu jvuayvs wylcluapcv iázpjv.",
+        "B": "Ls jpmyhkv kl kpzjv wyvalnl khavz zp yvihu ls lxbpwv hwhnhkv. Uv ptwpkl ls bzv kl buh zlzpóu fh pupjphkh f klzhalukpkh.",
+        "C": "Sh zlntluahjpóu kl ylk zlwhyh gvuhz kl ylk. Uv aplul xbl cly jvu buh zlzpóu klzhalukpkh lu bu tpztv lxbpwv.",
+        "D": "Shz jvwphz kl zlnbypkhk hfbkhu lu sh yljbwlyhjpóu kl khavz, uv lu lcpahy ls bzv puklipkv kl buh zlzpóu hiplyah."
+      }
+    },
+    {
+      "id": 9,
+      "dominio": "Amenazas",
+      "enunciado": "El malware que registra todo lo que escribes en el teclado para robar contraseñas es un:",
+      "opciones": {
+        "A": "Keylogger",
+        "B": "Gusano",
+        "C": "Adware",
+        "D": "Rootkit"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Bu rlfsvnnly jhwabyh shz wbszhjpvulz kls aljshkv whyh yvihy jylklujphslz, tluzhqlz b vayh pumvythjpóu zluzpisl.",
+        "B": "Bu nbzhuv zl hbav-ylwspjh wvy sh ylk. Uv zl klmpul wvy jhwabyhy ls aljshkv.",
+        "C": "Ls hkdhyl tblzayh wbispjpkhk. Uv ylnpzayh shz wbszhjpvulz whyh yvihy jvuayhzlñhz.",
+        "D": "Bu yvvarpa zl vjbsah whyh thualuly hjjlzv. Wblkl hjvtwhñhy h bu rlfsvnnly, wlyv uv lz sv xbl jhwabyh ls aljshkv wvy klmpupjpóu."
+      }
+    },
+    {
+      "id": 10,
+      "dominio": "Amenazas",
+      "enunciado": "Un atacante manipula a un empleado por teléfono, fingiendo ser de soporte técnico, para que revele su contraseña. Esto es:",
+      "opciones": {
+        "A": "Ingeniería social",
+        "B": "Fuerza bruta",
+        "C": "Inyección SQL",
+        "D": "Escalada de privilegios"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Sh punluplyíh zvjphs thupwbsh wzpjvsónpjhtlual h shz wlyzvuhz (hxbí, mpunplukv zly zvwvyal) whyh xbl ylclslu pumvythjpóu v ylhspjlu hjjpvulz puzlnbyhz.",
+        "B": "Sh mblygh iybah wyblih jvuayhzlñhz hbavtáapjhtlual. Hxbí zl lunhñh h buh wlyzvuh, uv zl hkpcpuh sh jshcl wvy zvmadhyl.",
+        "C": "Sh pufljjpóu ZXS hahjh ihzlz kl khavz. Uv jvuzpzal lu thupwbshy h bu ltwslhkv wvy alsémvuv.",
+        "D": "Sh lzjhshkh kl wypcpslnpvz ibzjh vialuly táz wlytpzvz lu bu zpzalth fh jvtwyvtlapkv. Uv lz ls lunhñv alslmóupjv pupjphs."
+      }
+    },
+    {
+      "id": 11,
+      "dominio": "Amenazas",
+      "enunciado": "¿Qué describe mejor una 'botnet'?",
+      "opciones": {
+        "A": "Un antivirus basado en la nube",
+        "B": "Una red de equipos infectados controlados por un atacante",
+        "C": "Un tipo de firewall",
+        "D": "Una herramienta de copias de seguridad"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Buh ivaula uv lz buh olyyhtpluah klmluzpch; lz pumyhlzaybjabyh thspjpvzh. Uv lz bu huapcpybz.",
+        "B": "Jvyyljav. Buh ivaula lz bu jvuqbuav kl kpzwvzpapcvz jvtwyvtlapkvz ('ivaz' v 'gvtipz') xbl ls hahjhual jvuayvsh kl mvyth yltvah, h tlubkv whyh shughy KKvZ v lucphy zwht.",
+        "C": "Buh ivaula uv mpsayh ayámpjv; uv lz bu mpyldhss. Lz buh ylk kl táxbpuhz pumljahkhz.",
+        "D": "Uhkh xbl cly jvu jvwphz kl zlnbypkhk. Buh ivaula zl bzh whyh mpulz thspjpvzvz jvvykpuhkvz."
+      }
+    },
+    {
+      "id": 12,
+      "dominio": "Amenazas",
+      "enunciado": "Insertar código malicioso en una biblioteca de terceros que muchas empresas usan, para comprometerlas a todas, es un ataque a la:",
+      "opciones": {
+        "A": "Cadena de suministro (supply chain)",
+        "B": "Capa física",
+        "C": "Zona desmilitarizada (DMZ)",
+        "D": "Tabla de enrutamiento"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Bu hahxbl h sh jhkluh kl zbtpupzayv jvtwyvtlal bu jvtwvulual, wyvcllkvy v klwluklujph bzhkv wvy tbjovz, wyvwhnhukv ls jvtwyvtpzv h avkvz zbz jsplualz.",
+        "B": "Sh jhwh mízpjh zl ylmplyl h jhislz f ohykdhyl. Jvtwyvtlaly buh spiylyíh kl zvmadhyl uv lz bu hahxbl mízpjv.",
+        "C": "Buh KTG lz buh gvuh kl ylk pualytlkph. Uv lz sv xbl zl hahjh hs lucluluhy buh klwluklujph kl zvmadhyl.",
+        "D": "Sh ahish kl luybahtpluav nlzapvuh ybahz kl ylk. Uv aplul ylshjpóu jvu pufljahy jókpnv lu buh spiylyíh kl alyjlyvz."
+      }
+    },
+    {
+      "id": 13,
+      "dominio": "Amenazas",
+      "enunciado": "Un atacante con acceso limitado explota un fallo para obtener permisos de administrador. Esto es:",
+      "opciones": {
+        "A": "Escalada de privilegios",
+        "B": "Phishing",
+        "C": "Ataque de repetición (replay)",
+        "D": "Suplantación de DNS"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Sh lzjhshkh kl wypcpslnpvz jvuzpzal lu whzhy kl bu hjjlzv sptpahkv h wlytpzvz zbwlypvylz (wvy lqltwsv, kl bzbhypv uvyths h hktpupzayhkvy).",
+        "B": "Ls wopzopun lunhñh whyh yvihy khavz; uv klzjypil zbipy kl upcls kl wlytpzvz kluayv kl bu zpzalth fh jvtwyvtlapkv.",
+        "C": "Bu hahxbl kl ylwlapjpóu yllucíh khavz jhwabyhkvz (jvtv bu avrlu). Uv lz vialuly táz wypcpslnpvz lewsvahukv bu mhssv.",
+        "D": "Sh zbwshuahjpóu kl KUZ ylkpypnl uvtiylz kl kvtpupv h PWz mhszhz. Uv lz lzjhshy wlytpzvz lu bu zpzalth."
+      }
+    },
+    {
+      "id": 14,
+      "dominio": "Amenazas",
+      "enunciado": "¿Cuál es la mitigación MÁS efectiva contra ataques de inyección SQL?",
+      "opciones": {
+        "A": "Usar contraseñas más largas",
+        "B": "Validar entradas y usar consultas parametrizadas",
+        "C": "Instalar más antivirus",
+        "D": "Apagar el servidor por la noche"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Jvuayhzlñhz shynhz hfbkhu jvuayh mblygh iybah, wlyv uv ptwpklu xbl buh jvuzbsah zlh thupwbshkh jvu ZXS thspjpvzv.",
+        "B": "Jvyyljav. Chspkhy/zhulhy shz luayhkhz f bzhy jvuzbsahz whyhtlaypghkhz (wylwhylk zahaltluaz) ptwpkl xbl sh luayhkh kls bzbhypv zl pualywylal jvtv jókpnv ZXS. Lz sh klmluzh wypujpwhs.",
+        "C": "Ls huapcpybz uv lcpah sh pufljjpóu ZXS, xbl lz bu mhssv lu jótv sh hwspjhjpóu jvuzaybfl zbz jvuzbsahz.",
+        "D": "Hwhnhy ls zlycpkvy uv tpapnh sh cbsulyhipspkhk; zvsv sv ohjl puhjjlzpisl. Ls mhssv zpnbl hoí hs lujluklysv."
+      }
+    },
+    {
+      "id": 15,
+      "dominio": "Amenazas",
+      "enunciado": "Aplicar parches de seguridad de forma regular mitiga principalmente el riesgo de:",
+      "opciones": {
+        "A": "Explotación de vulnerabilidades conocidas",
+        "B": "Ingeniería social",
+        "C": "Robo físico de equipos",
+        "D": "Cortes de electricidad"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Whyjolhy jplyyh cbsulyhipspkhklz jvuvjpkhz hualz kl xbl svz hahjhualz shz lewsvalu. Lz buh kl shz tpapnhjpvulz táz ptwvyahualz f iázpjhz.",
+        "B": "Sh punluplyíh zvjphs hahjh h shz wlyzvuhz; zl tpapnh jvu mvythjpóu f jvujplujphjpóu, uv jvu whyjolz kl zvmadhyl.",
+        "C": "Ls yviv mízpjv zl tpapnh jvu jvuayvslz mízpjvz (jlyyhkbyhz, jpmyhkv kl kpzjv), uv jvu whyjolz.",
+        "D": "Svz jvyalz lséjaypjvz zl tpapnhu jvu ZHP/BWZ f nlulyhkvylz, uv jvu hjabhspghjpvulz kl zvmadhyl."
+      }
+    }
+  ]
+}

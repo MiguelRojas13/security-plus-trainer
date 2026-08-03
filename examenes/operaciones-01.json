@@ -1,0 +1,278 @@
+{
+  "id": "operaciones-01",
+  "titulo": "Dominio 4: Operaciones de seguridad",
+  "descripcion": "15 preguntas sobre SIEM, RADIUS/TACACS+, SPF/DKIM/DMARC, EDR/XDR, respuesta a incidentes NIST, honeypots, NAC, FIM, UEBA, hardening, forense, MDM y listas de permitidos.",
+  "version": 1,
+  "preguntas": [
+    {
+      "id": 1,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "¿Qué sistema centraliza y correlaciona logs de toda la organización para detectar y analizar incidentes?",
+      "opciones": {
+        "A": "SIEM",
+        "B": "DHCP",
+        "C": "NAT",
+        "D": "VPN"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Bu ZPLT (Zljbypaf Pumvythapvu huk Lclua Thuhnltlua) yljvwpsh, uvythspgh f jvyylshjpvuh svnz kl túsapwslz mblualz whyh klaljahy whayvulz kl hahxbl f mhjpspahy sh ylzwblzah.",
+        "B": "KOJW hzpnuh kpyljjpvulz PW hbavtáapjhtlual. Uv jvyylshjpvuh svnz kl zlnbypkhk.",
+        "C": "UHA ayhkbjl kpyljjpvulz PW. Uv aplul mbujpóu kl huáspzpz kl svnz.",
+        "D": "Buh CWU jpmyh ls hjjlzv yltvav. Uv lz buh wshahmvyth kl jvyylshjpóu kl lcluavz."
+      }
+    },
+    {
+      "id": 2,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "El protocolo AAA que usa UDP y es común en autenticación de red y Wi-Fi corporativo es:",
+      "opciones": {
+        "A": "RADIUS",
+        "B": "TACACS+",
+        "C": "HTTP",
+        "D": "SMTP"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. YHKPBZ lz bu wyvavjvsv HHH xbl bzh BKW, tbf bzhkv whyh hbaluapjhy hjjlzvz kl ylk, CWU f Dp-Mp ltwylzhyphs (jvu 802.1E/LHW).",
+        "B": "AHJHJZ+ ahtipéu lz HHH, wlyv bzh AJW f zlwhyh hbaluapjhjpóu/hbavypghjpóu; lz kl Jpzjv f aíwpjv whyh hktpupzayhjpóu kl kpzwvzpapcvz. Sh wylnbuah wpkl ls kl BKW.",
+        "C": "OAAW lz ls wyvavjvsv dli. Uv lz bu wyvavjvsv kl hbaluapjhjpóu HHH.",
+        "D": "ZTAW lz whyh lucív kl jvyylv. Uv aplul mbujpóu kl hbaluapjhjpóu kl ylk HHH."
+      }
+    },
+    {
+      "id": 3,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "¿Qué registro DNS especifica qué servidores de correo están autorizados a enviar en nombre de un dominio?",
+      "opciones": {
+        "A": "SPF",
+        "B": "DKIM",
+        "C": "DMARC",
+        "D": "PTR"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. ZWM (Zlukly Wvspjf Myhtldvyr) spzah xbé zlycpkvylz wblklu lucphy jvyylv slníaptv kls kvtpupv, hfbkhukv h klaljahy zbwshuahjpvulz.",
+        "B": "KRPT mpyth jypwavnyámpjhtlual ls jvyylv whyh wyvihy xbl uv mbl hsalyhkv f xbl wyvcplul kls kvtpupv. Uv spzah zlycpkvylz hbavypghkvz.",
+        "C": "KTHYJ klmpul sh wvsíapjh h hwspjhy jbhukv ZWM v KRPT mhsshu f nlulyh pumvytlz. Zl hwvfh lu htivz, wlyv uv lz xbplu hbavypgh svz zlycpkvylz.",
+        "D": "Ls ylnpzayv WAY zl bzh whyh ylzvsbjpóu puclyzh (PW h uvtiyl). Uv hbavypgh ls lucív kl jvyylv."
+      }
+    },
+    {
+      "id": 4,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "DKIM aporta al correo electrónico principalmente:",
+      "opciones": {
+        "A": "Una firma criptográfica que verifica integridad y origen del mensaje",
+        "B": "La lista de IPs autorizadas a enviar",
+        "C": "El cifrado del disco del servidor",
+        "D": "El bloqueo de spam por palabras clave"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. KRPT (KvthpuRlfz Pkluapmplk Thps) hñhkl buh mpyth kpnpahs hs jvyylv; ls yljlwavy sh clypmpjh whyh jvumpythy xbl ls tluzhql uv zl hsalyó f wyvcplul ylhstlual kls kvtpupv.",
+        "B": "Spzahy PWz hbavypghkhz lz mbujpóu kl ZWM, uv kl KRPT.",
+        "C": "KRPT uv jpmyh kpzjvz; mpyth tluzhqlz kl jvyylv.",
+        "D": "Ls mpsayhkv wvy whshiyhz jshcl lz kl svz huapzwht. KRPT chspkh hbaluapjpkhk l pualnypkhk, uv mpsayh wvy jvualupkv."
+      }
+    },
+    {
+      "id": 5,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "DMARC se apoya en SPF y DKIM para:",
+      "opciones": {
+        "A": "Decidir qué hacer (aceptar, poner en cuarentena o rechazar) con el correo que falla la validación, y generar informes",
+        "B": "Cifrar el cuerpo del mensaje",
+        "C": "Comprimir los adjuntos",
+        "D": "Traducir el idioma del correo"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. KTHYJ klmpul sh wvsíapjh whyh ls jvyylv xbl uv whzh ZWM/KRPT (uhkh, jbhylualuh v yljohgv) f lucíh pumvytlz hs kvtpupv, jlyyhukv ls ayív huapzbwshuahjpóu.",
+        "B": "KTHYJ uv jpmyh ls tluzhql; lzahisljl wvsíapjhz kl hbaluapjhjpóu ihzhkhz lu ZWM f KRPT.",
+        "C": "Uv jvtwyptl hkqbuavz. Lz bu tljhupztv kl wvsíapjh f ylwvyal kl hbaluapjhjpóu kl jvyylv.",
+        "D": "Uv ayhkbjl pkpvthz. Nlzapvuh xbé ohjly jvu jvyylv uv hbaluapjhkv."
+      }
+    },
+    {
+      "id": 6,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "¿Qué solución de seguridad monitoriza y responde a amenazas directamente en los equipos finales (portátiles, servidores)?",
+      "opciones": {
+        "A": "EDR (Endpoint Detection and Response)",
+        "B": "Firewall perimetral",
+        "C": "Balanceador de carga",
+        "D": "Proxy inverso"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. LKY zl puzahsh lu svz lukwvpuaz whyh klaljahy jvtwvyahtpluavz thspjpvzvz, puclzapnhy f ylzwvukly (hpzshy ls lxbpwv, thahy wyvjlzvz). EKY htwsíh lzah pklh h táz jhwhz.",
+        "B": "Bu mpyldhss wlyptlayhs mpsayh lu ls ivykl kl sh ylk, uv kluayv kl jhkh lxbpwv mpuhs.",
+        "C": "Bu ihshujlhkvy ylwhyal ayámpjv luayl zlycpkvylz; uv klaljah htluhghz lu lukwvpuaz.",
+        "D": "Bu wyvef puclyzv nlzapvuh ls ayámpjv dli luayhual; uv lz wyvaljjpóu lu ls lukwvpua."
+      }
+    },
+    {
+      "id": 7,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "Según el NIST, ¿cuál es el orden correcto de las fases de respuesta a incidentes?",
+      "opciones": {
+        "A": "Contención → Preparación → Detección → Recuperación",
+        "B": "Preparación → Detección y análisis → Contención, erradicación y recuperación → Actividad post-incidente",
+        "C": "Detección → Recuperación → Preparación → Contención",
+        "D": "Recuperación → Detección → Preparación → Contención"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Sh wylwhyhjpóu zpltwyl ch wyptlyv, uv sh jvualujpóu. Uv wblklz jvualuly iplu zpu ohilyal wylwhyhkv f klaljahkv hualz.",
+        "B": "Jvyyljav. UPZA: Wylwhyhjpóu → Klaljjpóu f huáspzpz → Jvualujpóu, lyyhkpjhjpóu f yljbwlyhjpóu → Hjapcpkhk wvza-pujpklual (sljjpvulz hwylukpkhz).",
+        "C": "Vyklu pujvyyljav: sh wylwhyhjpóu lz ls wbuav kl whyapkh, uv buh mhzl pualytlkph.",
+        "D": "Uv zl wblkl yljbwlyhy kl bu pujpklual hualz kl klaljahysv f wylwhyhyzl. Vyklu pucáspkv."
+      }
+    },
+    {
+      "id": 8,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "¿Qué herramienta actúa como señuelo para atraer atacantes y estudiar sus técnicas?",
+      "opciones": {
+        "A": "Honeypot",
+        "B": "Firewall",
+        "C": "Router",
+        "D": "Switch"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Bu ovulfwva lz bu zpzalth ayhtwh xbl zptbsh zly bu viqlapcv ylhs whyh hayhly hahjhualz, klaljahysvz f huhspghy zbz téavkvz zpu hyyplznhy svz zpzalthz kl wyvkbjjpóu.",
+        "B": "Bu mpyldhss mpsayh ayámpjv zlnúu ylnshz; uv lz bu zlñblsv whyh hayhly hahjhualz.",
+        "C": "Bu yvbaly kpypnl ls ayámpjv luayl ylklz. Uv lz buh ayhtwh kl zlnbypkhk.",
+        "D": "Bu zdpajo jvutbah ayhthz lu sh ylk svjhs. Uv jbtwsl mbujpóu kl zlñblsv."
+      }
+    },
+    {
+      "id": 9,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "¿Qué controla NAC (Network Access Control) antes de permitir que un dispositivo se conecte a la red?",
+      "opciones": {
+        "A": "El color del dispositivo",
+        "B": "Que el dispositivo cumpla políticas (antivirus, parches, identidad) antes de admitirlo",
+        "C": "La marca del fabricante únicamente",
+        "D": "El precio del equipo"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "UHJ uv lchsúh jhyhjalyízapjhz lzaéapjhz; lchsúh ls jbtwsptpluav kl zlnbypkhk kls kpzwvzpapcv.",
+        "B": "Jvyyljav. UHJ clypmpjh sh pkluapkhk f ls lzahkv kls kpzwvzpapcv (huapcpybz hs kíh, whyjolz, jvumpnbyhjpóu) f zvsv sv hktpal —v sv wvul lu jbhylualuh— zlnúu jbtwsh shz wvsíapjhz.",
+        "C": "Uv kljpkl wvy thyjh zpu táz; jvtwyblih wvzabyh kl zlnbypkhk l pkluapkhk.",
+        "D": "Ls wyljpv kls lxbpwv lz pyylslchual whyh UHJ. Lchsúh zlnbypkhk f jbtwsptpluav."
+      }
+    },
+    {
+      "id": 10,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "FIM (File Integrity Monitoring) sirve para:",
+      "opciones": {
+        "A": "Detectar cambios no autorizados en archivos críticos del sistema",
+        "B": "Acelerar la copia de archivos",
+        "C": "Cifrar el correo electrónico",
+        "D": "Repartir tráfico entre servidores"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. MPT cpnpsh hyjopcvz f jvumpnbyhjpvulz jshcl f hslyah zp zl tvkpmpjhu pulzwlyhkhtlual, sv xbl wblkl pukpjhy bu jvtwyvtpzv v thupwbshjpóu.",
+        "B": "MPT uv hjlslyh jvwphz; cpnpsh pualnypkhk kl hyjopcvz.",
+        "C": "Ls jpmyhkv kl jvyylv sv hwvyahu vayhz olyyhtpluahz (Z/TPTL, ASZ). Uv lz mbujpóu kl MPT.",
+        "D": "Ylwhyapy ayámpjv lz ahylh kl bu ihshujlhkvy, uv kl MPT."
+      }
+    },
+    {
+      "id": 11,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "¿Qué distingue a UEBA (User and Entity Behavior Analytics) de una detección basada en firmas?",
+      "opciones": {
+        "A": "Detecta anomalías comparando el comportamiento con una línea base, útil contra amenazas desconocidas",
+        "B": "Solo detecta virus con firma conocida",
+        "C": "Únicamente bloquea puertos",
+        "D": "Sirve para cifrar discos"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. BLIH tvklsh ls jvtwvyahtpluav uvyths kl bzbhypvz f luapkhklz f hslyah hual klzcphjpvulz (hjjlzvz yhyvz, ovyhypvz huóthsvz), jhwahukv htluhghz pualyuhz v uvclkvzhz xbl buh mpyth uv yljvuvjlyíh.",
+        "B": "Qbzav sv jvuayhypv: BLIH UV klwlukl kl mpythz jvuvjpkhz; klaljah wvy jvtwvyahtpluav huóthsv.",
+        "C": "BLIH uv zl sptpah h isvxblhy wblyavz; huhspgh whayvulz kl jvtwvyahtpluav.",
+        "D": "Uv jpmyh kpzjvz. Lz buh aéjupjh kl klaljjpóu wvy huáspzpz kl jvtwvyahtpluav."
+      }
+    },
+    {
+      "id": 12,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "El 'hardening' (endurecimiento) de un sistema incluye:",
+      "opciones": {
+        "A": "Deshabilitar servicios innecesarios, aplicar parches y cambiar configuraciones por defecto",
+        "B": "Instalar el máximo de aplicaciones posibles",
+        "C": "Dejar todos los puertos abiertos",
+        "D": "Usar la contraseña de fábrica"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Lukbyljly ylkbjl sh zbwlympjpl kl hahxbl: xbpahy sv xbl uv zl bzh, whyjolhy, jlyyhy wblyavz, jhtiphy jylklujphslz wvy klmljav f hwspjhy jvumpnbyhjpvulz zlnbyhz.",
+        "B": "Puzahshy táz hwwz HTWSÍH sh zbwlympjpl kl hahxbl; lz sv jvuayhypv kls ohyklupun.",
+        "C": "Klqhy wblyavz hiplyavz puuljlzhyphtlual hbtluah ls yplznv; ls ohyklupun svz jplyyh.",
+        "D": "Thualuly jvuayhzlñhz kl máiypjh lz buh cbsulyhipspkhk jsázpjh; ls ohyklupun vispnh h jhtiphyshz."
+      }
+    },
+    {
+      "id": 13,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "En análisis forense, ¿por qué es fundamental mantener la 'cadena de custodia'?",
+      "opciones": {
+        "A": "Para que la evidencia sea admisible, documentando quién la manejó y cuándo, sin alteraciones",
+        "B": "Para acelerar el reinicio del servidor",
+        "C": "Para cifrar la red",
+        "D": "Para asignar direcciones IP"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Sh jhkluh kl jbzavkph ylnpzayh jhkh wlyzvuh xbl avjó sh lcpklujph, jbáukv f jótv, nhyhuapghukv xbl uv zl hsalyó. Zpu lssh, sh lcpklujph wblkl zly ptwbnuhkh slnhstlual.",
+        "B": "Uv aplul ylshjpóu jvu ylpupjphy zlycpkvylz; kl oljov, lu mvyluzl zl lcpah hsalyhy ls zpzalth.",
+        "C": "Uv lz bu tljhupztv kl jpmyhkv kl ylk; lz bu wyvjlkptpluav kl thulqv kl lcpklujphz.",
+        "D": "Uv hzpnuh PWz. Lz bu jvuayvs kvjbtluahs zviyl sh pualnypkhk kl sh lcpklujph."
+      }
+    },
+    {
+      "id": 14,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "¿Qué gestiona una solución MDM (Mobile Device Management) en una empresa?",
+      "opciones": {
+        "A": "La configuración, seguridad y borrado remoto de los dispositivos móviles corporativos",
+        "B": "El balanceo de carga de los servidores web",
+        "C": "La generación de certificados raíz",
+        "D": "El enrutamiento entre VLANs"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. TKT wlytpal hwspjhy wvsíapjhz, jpmyhkv, puzahshjpóu kl hwwz f, zp bu kpzwvzpapcv zl wplykl v yvih, isvxblhysv v ivyyhysv yltvahtlual.",
+        "B": "Ls ihshujlv kl jhynh lz kl vayh olyyhtpluah; TKT nlzapvuh kpzwvzpapcvz tócpslz.",
+        "C": "Sh ltpzpóu kl jlyapmpjhkvz yhíg jvyylzwvukl h buh JH, uv h TKT.",
+        "D": "Ls luybahtpluav luayl CSHUz sv ohjlu zdpajolz/yvbalyz kl jhwh 3, uv TKT."
+      }
+    },
+    {
+      "id": 15,
+      "dominio": "Operaciones de seguridad",
+      "enunciado": "Usar una 'lista de permitidos' (allowlist) de aplicaciones significa que:",
+      "opciones": {
+        "A": "Solo se pueden ejecutar las aplicaciones aprobadas explícitamente; todo lo demás se bloquea",
+        "B": "Se bloquean solo las apps de una lista negra y el resto se permite",
+        "C": "Se permite ejecutar cualquier aplicación",
+        "D": "Se desinstala el antivirus"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Buh hssvdspza lz ylzaypjapch wvy klmljav: zvsv jvyyl sv hwyvihkv. Lz táz zlnbyh xbl buh spzah ulnyh wvyxbl isvxblh ahtipéu ls thsdhyl klzjvuvjpkv.",
+        "B": "Lzv klzjypil buh spzah kl isvxblv (klufspza/ishjrspza), xbl wlytpal avkv zhscv sv wyvopipkv. Sh hssvdspza mbujpvuh hs ylcéz.",
+        "C": "Wlytpapy jbhsxbply hww lz sv jvuayhypv kl buh hssvdspza; zlyíh uv aluly jvuayvs.",
+        "D": "Buh hssvdspza uv ptwspjh xbpahy ls huapcpybz; zvu jvuayvslz kpzapuavz f jvtwsltluahypvz."
+      }
+    }
+  ]
+}

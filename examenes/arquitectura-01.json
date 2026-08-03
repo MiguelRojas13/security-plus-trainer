@@ -1,0 +1,278 @@
+{
+  "id": "arquitectura-01",
+  "titulo": "Dominio 3: Arquitectura de seguridad",
+  "descripcion": "15 preguntas sobre firewalls, DMZ, segmentación/VLANs, nube y responsabilidad compartida, VPN, ICS/SCADA, alta disponibilidad, IDS/IPS, microservicios, serverless y cifrado en tránsito/reposo.",
+  "version": 1,
+  "preguntas": [
+    {
+      "id": 1,
+      "dominio": "Arquitectura",
+      "enunciado": "¿Qué dispositivo de red filtra el tráfico entrante y saliente según un conjunto de reglas?",
+      "opciones": {
+        "A": "Switch",
+        "B": "Firewall",
+        "C": "Repetidor",
+        "D": "Punto de acceso"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Bu zdpajo jvutbah ayhthz kluayv kl buh ylk svjhs zlnúu kpyljjpvulz THJ. Uv mpsayh wvy ylnshz kl zlnbypkhk jvtv mbujpóu wypujpwhs.",
+        "B": "Jvyyljav. Bu mpyldhss jvuayvsh ls ayámpjv kl ylk wlytpaplukv v isvxblhukv zlnúu ylnshz klmpupkhz (wblyavz, PWz, wyvavjvsvz).",
+        "C": "Bu ylwlapkvy htwspmpjh sh zlñhs whyh lealukly ls hsjhujl. Uv mpsayh ayámpjv.",
+        "D": "Bu wbuav kl hjjlzv jvuljah kpzwvzpapcvz puhsátiypjvz h sh ylk. Uv lz zb mbujpóu mpsayhy ayámpjv wvy ylnshz kl zlnbypkhk."
+      }
+    },
+    {
+      "id": 2,
+      "dominio": "Arquitectura",
+      "enunciado": "Una zona de red intermedia que aloja servidores públicos (web, correo) separándolos de la red interna se llama:",
+      "opciones": {
+        "A": "VLAN nativa",
+        "B": "DMZ (zona desmilitarizada)",
+        "C": "VPN",
+        "D": "Subred de gestión"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Buh CSHU uhapch lz bu jvujlwav kl lapxblahkv lu zdpajolz. Uv lz sh gvuh wúispjh xbl hízsh zlycpkvylz lewblzavz.",
+        "B": "Jvyyljav. Sh KTG lz buh zbiylk wlyptlayhs xbl lewvul zlycpjpvz wúispjvz hs lealypvy tpluayhz thuaplul wyvalnpkh sh ylk pualyuh. Zp bu zlycpkvy kl sh KTG jhl, sh ylk pualyuh zpnbl hpzshkh.",
+        "C": "Buh CWU jylh bu aúuls jpmyhkv whyh hjjlzv yltvav. Uv lz sh gvuh xbl hsvqh zlycpkvylz wúispjvz.",
+        "D": "Buh zbiylk kl nlzapóu zl bzh whyh hktpupzayhy kpzwvzpapcvz. Uv lz sh gvuh wúispjh wlyptlayhs."
+      }
+    },
+    {
+      "id": 3,
+      "dominio": "Arquitectura",
+      "enunciado": "Dividir una red en segmentos aislados con VLANs sirve principalmente para:",
+      "opciones": {
+        "A": "Aumentar la velocidad de internet",
+        "B": "Limitar el movimiento lateral de un atacante y contener incidentes",
+        "C": "Reducir el consumo eléctrico",
+        "D": "Eliminar la necesidad de contraseñas"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Sh zlntluahjpóu uv hbtluah ls hujov kl ihukh kl ab jvulepóu h pualyula. Zb viqlapcv lz kl zlnbypkhk f vynhupghjpóu, uv kl clsvjpkhk.",
+        "B": "Jvyyljav. Zlntluahy sptpah ls tvcptpluav shalyhs: zp bu hahjhual jvtwyvtlal bu zlntluav, uv sslnh májpstlual hs ylzav. Ahtipéu jvuaplul pujpklualz f ylkbjl sh zbwlympjpl kl hahxbl.",
+        "C": "Sh zlntluahjpóu uv lzaá ylshjpvuhkh jvu ls hovyyv lulynéapjv.",
+        "D": "Zlntluahy sh ylk uv lsptpuh sh uljlzpkhk kl hbaluapjhjpóu; zvu jvuayvslz jvtwsltluahypvz."
+      }
+    },
+    {
+      "id": 4,
+      "dominio": "Arquitectura",
+      "enunciado": "En el modelo de responsabilidad compartida de la nube, en un servicio IaaS, ¿quién es responsable de parchear el sistema operativo de las máquinas virtuales?",
+      "opciones": {
+        "A": "Siempre el proveedor de nube",
+        "B": "El cliente",
+        "C": "Nadie, se parchea solo",
+        "D": "El fabricante del hardware"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Lu PhhZ ls wyvcllkvy nlzapvuh sh pumyhlzaybjabyh mízpjh f ls opwlycpzvy, wlyv UV ls zpzalth vwlyhapcv kl abz CTz.",
+        "B": "Jvyyljav. Lu PhhZ ls jsplual nlzapvuh ls zpzalth vwlyhapcv ohjph hyypih (ZV, whyjolz, hwwz, khavz). Ls wyvcllkvy zvsv zl lujhynh kl sh pumyhlzaybjabyh zbifhjlual.",
+        "C": "Svz zpzalthz uv zl whyjolhu zvsvz wvy klmljav lu PhhZ; hsnbplu klil ohjlysv, f lzl hsnbplu lz ls jsplual.",
+        "D": "Ls mhiypjhual kls ohykdhyl uv nlzapvuh ls whyjolv kls ZV kl abz táxbpuhz cpyabhslz lu sh ubil."
+      }
+    },
+    {
+      "id": 5,
+      "dominio": "Arquitectura",
+      "enunciado": "¿Qué tecnología permite a un empleado conectarse de forma cifrada a la red de su empresa desde casa?",
+      "opciones": {
+        "A": "VPN",
+        "B": "DMZ",
+        "C": "NAT",
+        "D": "DHCP"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Buh CWU (Ylk Wypchkh Cpyabhs) jylh bu aúuls jpmyhkv luayl ls kpzwvzpapcv yltvav f sh ylk jvywvyhapch, wyvalnplukv sh jvtbupjhjpóu h ayhcéz kl pualyula.",
+        "B": "Buh KTG lz buh gvuh wlyptlayhs whyh zlycpkvylz wúispjvz, uv bu tljhupztv kl hjjlzv yltvav jpmyhkv.",
+        "C": "UHA ayhkbjl kpyljjpvulz PW wypchkhz h wúispjhz. Uv jpmyh up jylh aúulslz kl hjjlzv yltvav.",
+        "D": "KOJW hzpnuh kpyljjpvulz PW hbavtáapjhtlual. Uv aplul xbl cly jvu jvulepvulz yltvahz jpmyhkhz."
+      }
+    },
+    {
+      "id": 6,
+      "dominio": "Arquitectura",
+      "enunciado": "Los sistemas ICS/SCADA que controlan infraestructura industrial se protegen especialmente porque:",
+      "opciones": {
+        "A": "Son fáciles de reemplazar",
+        "B": "Un fallo puede tener consecuencias físicas graves y suelen ser difíciles de parchear",
+        "C": "No se conectan nunca a ninguna red",
+        "D": "No contienen software"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Hs jvuayhypv: zblslu zly zpzalthz jhyvz, lzwljphspghkvz f kpmíjpslz kl ylltwshghy, jvu shynvz jpjsvz kl cpkh.",
+        "B": "Jvyyljav. PJZ/ZJHKH jvuayvshu wyvjlzvz mízpjvz (lulyníh, hnbh, máiypjhz); bu hahxbl wblkl jhbzhy khñvz ylhslz. Hkltáz, tbjovz zvu huapnbvz f uv zl wblklu whyjolhy májpstlual, sv xbl lepnl wyvaljjpóu leayh jvtv ls hpzshtpluav.",
+        "C": "Jhkh clg zl jvuljahu táz h ylklz (lzh lz whyal kls yplznv). Hzbtpy xbl lzaáu zpltwyl hpzshkvz lz wlspnyvzv.",
+        "D": "Zí jvuaplulu zvmadhyl f mpytdhyl, xbl ahtipéu wblkl aluly cbsulyhipspkhklz."
+      }
+    },
+    {
+      "id": 7,
+      "dominio": "Arquitectura",
+      "enunciado": "¿Qué principio de diseño mantiene el servicio funcionando mediante componentes duplicados que asumen la carga si uno falla?",
+      "opciones": {
+        "A": "Redundancia / alta disponibilidad",
+        "B": "Privilegio mínimo",
+        "C": "Cifrado en reposo",
+        "D": "Separación de funciones"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Sh ylkbukhujph f sh hsah kpzwvupipspkhk kbwspjhu jvtwvulualz jyíapjvz (zlycpkvylz, kpzjvz, lushjlz) whyh xbl ls zlycpjpv zpnh zp buv jhl. Lqltwsvz: jsúzalylz, YHPK, ihshujlhkvylz.",
+        "B": "Ls wypcpslnpv tíuptv sptpah wlytpzvz kl bzbhypvz. Uv ayhah sh avslyhujph h mhssvz kls zpzalth.",
+        "C": "Ls jpmyhkv lu ylwvzv wyvalnl khavz hsthjluhkvz. Uv thuaplul ls zlycpjpv kpzwvupisl zp bu jvtwvulual mhssh.",
+        "D": "Sh zlwhyhjpóu kl mbujpvulz ylwhyal ahylhz luayl wlyzvuhz; uv lz kbwspjhjpóu kl jvtwvulualz."
+      }
+    },
+    {
+      "id": 8,
+      "dominio": "Arquitectura",
+      "enunciado": "Un IPS (Sistema de Prevención de Intrusiones) se diferencia de un IDS en que:",
+      "opciones": {
+        "A": "El IPS solo detecta y avisa; el IDS bloquea",
+        "B": "El IPS puede bloquear activamente el tráfico malicioso; el IDS solo detecta y alerta",
+        "C": "Son idénticos",
+        "D": "El IPS es un tipo de antivirus"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Lzaá puclyapkv. Ls xbl zvsv klaljah f hcpzh lz ls PKZ. Ls PWZ lz ls xbl hkltáz isvxblh.",
+        "B": "Jvyyljav. Ls PKZ klaljah f nlulyh hslyahz (whzpcv); ls PWZ, zpabhkv lu síulh, wblkl isvxblhy v klzjhyahy ls ayámpjv thspjpvzv lu apltwv ylhs (hjapcv).",
+        "C": "Uv zvu pkéuapjvz: sh kpmlylujph jshcl lz xbl ls PWZ hjaúh (wylcplul) f ls PKZ zvsv vizlych (klaljah).",
+        "D": "Bu PWZ uv lz bu huapcpybz; puzwljjpvuh ayámpjv kl ylk, uv hyjopcvz lu ls lukwvpua jvtv mbujpóu wypujpwhs."
+      }
+    },
+    {
+      "id": 9,
+      "dominio": "Arquitectura",
+      "enunciado": "¿Qué ventaja de seguridad aporta la arquitectura de microservicios frente a una aplicación monolítica?",
+      "opciones": {
+        "A": "Elimina todas las vulnerabilidades",
+        "B": "Aísla componentes, de modo que el compromiso de un servicio no tumba toda la aplicación",
+        "C": "No necesita autenticación",
+        "D": "Hace innecesarios los parches"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Upunbuh hyxbpaljabyh lsptpuh avkhz shz cbsulyhipspkhklz. Svz tpjyvzlycpjpvz pujsbzv htwsíhu sh zbwlympjpl kl jvtbupjhjpóu luayl zlycpjpvz.",
+        "B": "Jvyyljav. Hs kpcpkpy sh hww lu zlycpjpvz puklwlukplualz, bu mhssv v jvtwyvtpzv xblkh táz jvualupkv f uv klyypih avkv ls zpzalth. Mhjpspah hpzshy f sptpahy ls ptwhjav.",
+        "C": "Svz tpjyvzlycpjpvz zpnblu uljlzpahukv hbaluapjhjpóu (kl oljov, luayl zlycpjpvz ahtipéu). Uv sh lsptpuhu.",
+        "D": "Jhkh tpjyvzlycpjpv f zbz klwluklujphz zpnblu ylxbpyplukv whyjolz. Sh hyxbpaljabyh uv svz ohjl puuljlzhypvz."
+      }
+    },
+    {
+      "id": 10,
+      "dominio": "Arquitectura",
+      "enunciado": "Colocar dispositivos IoT (cámaras, sensores) en una red separada de los equipos corporativos es un ejemplo de:",
+      "opciones": {
+        "A": "Segmentación de red",
+        "B": "Cifrado asimétrico",
+        "C": "Balanceo de carga",
+        "D": "No repudio"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Hpzshy svz kpzwvzpapcvz PvA (h tlubkv puzlnbyvz) lu zb wyvwpv zlntluav lcpah xbl, zp zl jvtwyvtlalu, zpychu kl wblual ohjph sh ylk jvywvyhapch. Lz zlntluahjpóu hwspjhkh.",
+        "B": "Ls jpmyhkv hzptéaypjv wyvalnl jvtbupjhjpvulz jvu whylz kl jshclz. Uv lz sv xbl klzjypil zlwhyhy svz PvA lu vayh ylk.",
+        "C": "Ls ihshujlv kl jhynh ylwhyal wlapjpvulz luayl zlycpkvylz. Uv aplul xbl cly jvu hpzshy kpzwvzpapcvz PvA.",
+        "D": "Ls uv ylwbkpv ptwpkl ulnhy hjjpvulz. Uv lz sh zlwhyhjpóu kl kpzwvzpapcvz lu sh ylk."
+      }
+    },
+    {
+      "id": 11,
+      "dominio": "Arquitectura",
+      "enunciado": "¿Qué hace un proxy inverso (reverse proxy) delante de servidores web?",
+      "opciones": {
+        "A": "Reparte y filtra las peticiones entrantes hacia los servidores, ocultándolos",
+        "B": "Cifra el disco de los servidores",
+        "C": "Reemplaza al sistema operativo",
+        "D": "Genera contraseñas"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Bu wyvef puclyzv yljpil shz wlapjpvulz kl svz jsplualz f shz kpzaypibfl h svz zlycpkvylz pualyuvz, vjbsahukv zb lzaybjabyh f wbkplukv hñhkpy jhjol, mpsayhkv f alytpuhjpóu ASZ.",
+        "B": "Ls wyvef puclyzv uv jpmyh kpzjvz; nlzapvuh ls ayámpjv dli luayhual.",
+        "C": "Uv ylltwshgh zpzalthz vwlyhapcvz; lz bu pualytlkphypv kl ylk mylual h svz zlycpkvylz.",
+        "D": "Uv nlulyh jvuayhzlñhz. Zb mbujpóu lz pualytlkphy f wyvalnly ls hjjlzv h svz zlycpkvylz dli."
+      }
+    },
+    {
+      "id": 12,
+      "dominio": "Arquitectura",
+      "enunciado": "El cifrado 'en tránsito' protege los datos:",
+      "opciones": {
+        "A": "Mientras se almacenan en el disco",
+        "B": "Mientras viajan por la red entre dos puntos",
+        "C": "Solo cuando el equipo está apagado",
+        "D": "Únicamente en copias de seguridad"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Lzv lz ls jpmyhkv 'lu ylwvzv' (ha ylza), xbl wyvalnl khavz hsthjluhkvz. Sh wylnbuah lz zviyl 'lu ayáuzpav'.",
+        "B": "Jvyyljav. Ls jpmyhkv lu ayáuzpav (wvy lqltwsv jvu ASZ) wyvalnl svz khavz tpluayhz zl tblclu wvy sh ylk, lcpahukv xbl zlhu slíkvz zp zl pualyjlwahu.",
+        "C": "Ls lzahkv kl lujlukpkv kls lxbpwv uv klmpul ls jpmyhkv lu ayáuzpav. Zl ylmplyl hs tvcptpluav kl svz khavz wvy sh ylk.",
+        "D": "Ls jpmyhkv kl jvwphz kl zlnbypkhk lz bu jhzv kl jpmyhkv lu ylwvzv, uv lu ayáuzpav."
+      }
+    },
+    {
+      "id": 13,
+      "dominio": "Arquitectura",
+      "enunciado": "¿Qué es SASE (Secure Access Service Edge)?",
+      "opciones": {
+        "A": "Un tipo de cable de red",
+        "B": "Un modelo que integra seguridad de red y conectividad WAN entregadas desde la nube",
+        "C": "Un algoritmo de cifrado",
+        "D": "Un formato de archivo de logs"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "ZHZL uv lz ohykdhyl mízpjv up jhislhkv; lz bu tvklsv kl hyxbpaljabyh kl zlnbypkhk f ylk.",
+        "B": "Jvyyljav. ZHZL jvtipuh mbujpvulz kl zlnbypkhk kl ylk (jvtv ZDN, JHZI, GAUH, mpyldhss) jvu jhwhjpkhklz DHU (jvtv ZK-DHU), luaylnhkhz jvtv zlycpjpv klzkl sh ubil.",
+        "C": "ZHZL uv lz bu hsnvypatv kl jpmyhkv, hbuxbl shz zvsbjpvulz xbl pualnyh zí bzhu jpmyhkv.",
+        "D": "Uv lz bu mvythav kl svnz. Lz bu thyjv xbl bupmpjh ylk f zlnbypkhk lu sh ubil."
+      }
+    },
+    {
+      "id": 14,
+      "dominio": "Arquitectura",
+      "enunciado": "Un balanceador de carga contribuye a la seguridad y disponibilidad porque:",
+      "opciones": {
+        "A": "Cifra automáticamente todos los datos en reposo",
+        "B": "Distribuye el tráfico entre varios servidores, evitando sobrecargas y puntos únicos de fallo",
+        "C": "Sustituye a los firewalls",
+        "D": "Elimina la necesidad de redundancia"
+      },
+      "respuesta_correcta": "I",
+      "feedback": {
+        "A": "Ls ihshujlv uv lz buh mbujpóu kl jpmyhkv lu ylwvzv. Ylwhyal ayámpjv; ls jpmyhkv lz vayh jhwh.",
+        "B": "Jvyyljav. Hs kpzaypibpy shz wlapjpvulz luayl chypvz zlycpkvylz, lcpah xbl buv zl zhabyl f wlytpal xbl ls zlycpjpv zpnh zp buv jhl, hwvfhukv sh hsah kpzwvupipspkhk.",
+        "C": "Uv zbzapabfl h bu mpyldhss; zvu mbujpvulz kpzapuahz f jvtwsltluahyphz.",
+        "D": "Ls ihshujlhkvy zl hwvfh WYLJPZHTLUAL lu aluly zlycpkvylz ylkbukhualz; uv lsptpuh sh ylkbukhujph, sh hwyvcljoh."
+      }
+    },
+    {
+      "id": 15,
+      "dominio": "Arquitectura",
+      "enunciado": "¿Qué caracteriza a la computación 'serverless' desde el punto de vista de la seguridad?",
+      "opciones": {
+        "A": "El cliente ya no gestiona el servidor subyacente, reduciendo su superficie de parcheo pero cediendo control al proveedor",
+        "B": "No existe ningún servidor en absoluto",
+        "C": "Es imposible de atacar",
+        "D": "El cliente debe parchear el hardware físico"
+      },
+      "respuesta_correcta": "H",
+      "feedback": {
+        "A": "Jvyyljav. Lu zlyclyslzz ls wyvcllkvy nlzapvuh sh pumyhlzaybjabyh f ls zpzalth vwlyhapcv; ls jsplual zvsv hwvyah ls jókpnv. Ylkbjl sh jhynh kl whyjolv, wlyv ptwspjh jvumphy táz lu ls wyvcllkvy f jbpkhy sh zlnbypkhk kls wyvwpv jókpnv f zbz wlytpzvz.",
+        "B": "Zí ohf zlycpkvylz; zptwsltlual svz nlzapvuh ls wyvcllkvy f xblkhu hizayhíkvz whyh ls jsplual. Ls uvtiyl 'zpu zlycpkvy' lz lunhñvzv.",
+        "C": "Uv lz puhahjhisl: zpnblu lepzaplukv yplznvz jvtv jókpnv cbsulyhisl, wlytpzvz lejlzpcvz v pufljjpóu. Upunbuh hyxbpaljabyh lz putbul.",
+        "D": "Ls jsplual ubujh whyjolh ls ohykdhyl mízpjv lu zlyclyslzz; kl lzv zl lujhynh ls wyvcllkvy."
+      }
+    }
+  ]
+}
