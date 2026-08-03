@@ -1,10 +1,15 @@
 # CompTIA::Lab — Plataforma de exámenes SY0-701
 
-Plataforma web **autónoma y offline** para practicar exámenes tipo test de CompTIA Security+ (SY0-701). Todo el proyecto vive en un único archivo (`plataforma.html`): HTML, CSS y JavaScript, sin librerías externas, sin CDN y sin ninguna llamada a internet. Las gráficas están dibujadas a mano con SVG puro.
+Plataforma web para practicar exámenes tipo test de CompTIA Security+ (SY0-701). Todo el proyecto vive en un único archivo (`plataforma.html`): HTML, CSS y JavaScript, sin librerías externas ni CDN. Puede abrirse directamente desde el disco (`file://`) o servirse desde una URL (por ejemplo, GitHub Pages); en ambos casos, tus perfiles y tu histórico se guardan localmente en el navegador de este dispositivo. Las gráficas están dibujadas a mano con SVG puro.
 
 ## Cómo abrirlo
 
-Haz doble clic en [`plataforma.html`](plataforma.html) y se abrirá en tu navegador por defecto (funciona directamente con `file://`, no necesita servidor). Todos los datos (perfiles, exámenes importados, histórico) se guardan en el `localStorage` del navegador, en este mismo equipo.
+Puedes usarlo de dos formas:
+
+- **Localmente**: haz doble clic en [`plataforma.html`](plataforma.html) y se abrirá en tu navegador por defecto (funciona directamente con `file://`, no necesita servidor).
+- **Desde una URL**: si el proyecto está publicado (por ejemplo, en GitHub Pages), simplemente abre esa dirección en tu navegador.
+
+En ambos casos, los datos (perfiles, exámenes importados, histórico) se guardan en el `localStorage` del navegador de este dispositivo — nunca se envían a ningún servidor.
 
 ## Uso
 
