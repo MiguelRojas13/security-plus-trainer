@@ -1,3 +1,8 @@
+> **English summary** · CompTIA::Lab is a single-file web platform (HTML, CSS and vanilla JavaScript, no dependencies) to practice CompTIA Security+ SY0-701 exams. It supports multiple local profiles, timed practice exams, attempt history, per-domain score statistics drawn with pure SVG, and importable JSON question banks. All data stays in the browser's localStorage. I built it to prepare for my own Security+ certification.
+
+---
+
+
 # CompTIA::Lab — Plataforma de exámenes SY0-701
 
 Plataforma web para practicar exámenes tipo test de CompTIA Security+ (SY0-701). Todo el proyecto vive en un único archivo (`plataforma.html`): HTML, CSS y JavaScript, sin librerías externas ni CDN. Puede abrirse directamente desde el disco (`file://`) o servirse desde una URL (por ejemplo, GitHub Pages); en ambos casos, tus perfiles y tu histórico se guardan localmente en el navegador de este dispositivo. Las gráficas están dibujadas a mano con SVG puro.
